@@ -125,19 +125,24 @@ lokai/
 │   │   ├── VoiceHomeHero.tsx
 │   │   ├── ConversationWorkspace.tsx
 │   │   ├── SchemeResultsPanel.tsx
+│   │   ├── SchemeDetailModal.tsx
 │   │   ├── SchemeComparisonView.tsx
 │   │   ├── ApplicationGuideModal.tsx
 │   │   ├── DocumentChecklistModal.tsx
+│   │   ├── AudioControls.tsx
 │   │   └── HelpModal.tsx
 │   ├── data/schemes.json
 │   ├── engine/
 │   │   ├── conversationEngine.ts
 │   │   └── eligibilityEngine.ts
 │   ├── hooks/useSpeechAssistant.ts
-│   ├── services/lokaiService.ts
+│   ├── services/
+│   │   ├── lokaiService.ts
+│   │   └── speechProviders.ts
 │   ├── types/lokai.ts
 │   ├── utils/
 │   │   ├── languages.ts
+│   │   ├── spokenTranslations.ts
 │   │   └── whatsapp.ts
 │   ├── App.tsx
 │   ├── index.css
@@ -147,7 +152,13 @@ lokai/
 ├── docker-compose.yml
 ├── .dockerignore
 ├── .env.example
+├── .gitignore
+├── bun.lock
+├── index.html
+├── metadata.json
 ├── package.json
+├── tsconfig.json
+├── vite.config.ts
 └── README.md
 ```
 
