@@ -1,0 +1,6 @@
+{
+  "name": "LokAI — Government Benefits. Made Accessible.",
+  "description": "Voice-first multilingual AI government welfare navigator helping Indian citizens discover schemes, check eligibility, prepare documents, and follow step-by-step application guides.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

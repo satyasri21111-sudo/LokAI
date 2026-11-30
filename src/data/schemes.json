@@ -1,0 +1,2025 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "shortName": "PM-KISAN",
+    "governmentAuthority": "Ministry of Agriculture & Farmers Welfare, Government of India",
+    "category": "farming",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Small, marginal, and landholding farmer families across India owning cultivable land.",
+    "shortDescription": "Central Sector direct income support scheme providing ₹6,000 per year to eligible landholding farmer families across India.",
+    "benefitsSummary": "₹6,000 per year paid directly to your Aadhaar-seeded bank account in three equal installments of ₹2,000 every 4 months.",
+    "benefitAmountDetails": [
+      "₹6,000 annual income support per eligible landholding farmer family.",
+      "Disbursed in three equal four-monthly installments of ₹2,000 via Direct Benefit Transfer (DBT).",
+      "Mandatory e-KYC, land seeding, and NPCI Aadhaar-bank seeding required to receive installments."
+    ],
+    "eligibilityRequirements": [
+      "Farmer family (husband, wife, and minor children) owning cultivable land as per state/UT land records.",
+      "Valid Aadhaar card linked to an active bank account enabled for Direct Benefit Transfer (DBT).",
+      "Mandatory PM-KISAN e-KYC completed online, via the PM-KISAN mobile app, or at a CSC."
+    ],
+    "exclusionCriteria": [
+      "Institutional landholders.",
+      "Income-tax payers in the last assessment year.",
+      "Serving or retired government employees (excluding Multi-Tasking Staff / Class IV / Group D employees).",
+      "Retired pensioners receiving ₹10,000 or more per month (excluding Class IV / Group D pensioners).",
+      "Holders of constitutional posts, Ministers, MPs, MLAs, and registered professionals (doctors, engineers, lawyers, CAs, architects)."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card",
+        "simpleExplanation": "Mandatory for farmer registration, e-KYC, and DBT payment transfer.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "land_records",
+        "name": "Land Ownership Records (ROR / Passbook / Khatauni)",
+        "simpleExplanation": "Proves cultivable land ownership in the farmer family's name as per state revenue records.",
+        "whereToGet": "State Revenue Portal (e.g., Meebhoomi in AP) / Tahsildar",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Bank Passbook (Aadhaar-Seeded DBT Account)",
+        "simpleExplanation": "Installments of ₹2,000 are transferred directly to your Aadhaar-linked bank account.",
+        "whereToGet": "Your Bank Branch or India Post Payments Bank (IPPB)",
+        "mandatory": true
+      },
+      {
+        "id": "mobile_number",
+        "name": "Mobile Number Linked with Aadhaar",
+        "simpleExplanation": "Used for OTP-based e-KYC and installment SMS alerts.",
+        "whereToGet": "Update at Aadhaar Seva Kendra if not linked",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Online self-registration on pmkisan.gov.in (Farmers Corner), via Common Service Centre (CSC), or through the local Village Agriculture / Revenue Officer.",
+    "officialWebsite": "https://pmkisan.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Keep Land Records, Aadhaar, and Bank Passbook Ready",
+        "instruction": "Collect your latest land ownership record (Pattadar Passbook / ROR / Khatauni), Aadhaar card, and bank passbook. Confirm with your bank that Aadhaar DBT seeding is active.",
+        "spokenText": "Step 1. Keep your land ownership record, Aadhaar card, and Aadhaar-linked bank passbook ready.",
+        "portalOrOffice": "At home / Bank branch",
+        "tip": "If DBT seeding is inactive, you can open an Aadhaar-seeded India Post Payments Bank (IPPB) account."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Register on PM-KISAN Portal or Visit a CSC",
+        "instruction": "Go to pmkisan.gov.in and select 'New Farmer Registration' under Farmers Corner, or visit your nearest Common Service Centre (CSC) or Village Agriculture Office.",
+        "spokenText": "Step 2. Open pmkisan dot gov dot in and choose New Farmer Registration, or visit a Common Service Centre.",
+        "portalOrOffice": "pmkisan.gov.in / CSC"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Submit Land Survey Details for State Verification",
+        "instruction": "Enter your state, district, village, survey/khata number, and land area accurately, then upload your land record copy for State Nodal Officer verification.",
+        "spokenText": "Step 3. Enter your village and land survey number accurately and submit for state verification.",
+        "portalOrOffice": "PM-KISAN Portal / State Revenue Verification"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Complete Mandatory PM-KISAN e-KYC",
+        "instruction": "Complete e-KYC via Aadhaar OTP on pmkisan.gov.in, Face Authentication in the PM-KISAN mobile app, or biometric authentication at a CSC.",
+        "spokenText": "Step 4. Complete your mandatory PM-KISAN e-K-Y-C online, on the mobile app, or at a Common Service Centre.",
+        "portalOrOffice": "pmkisan.gov.in / CSC",
+        "tip": "Installments require e-KYC, land seeding, and Aadhaar bank seeding to show 'Yes'."
+      },
+      {
+        "stepNumber": 5,
+        "title": "Track Registration and Installment Status",
+        "instruction": "Save your registration number and check 'Know Your Status' on pmkisan.gov.in or call helpline 155261 / 011-24300606.",
+        "spokenText": "Step 5. Save your registration number and check your status on pmkisan dot gov dot in or call 155261.",
+        "portalOrOffice": "pmkisan.gov.in / Helpline 155261"
+      }
+    ],
+    "officialSources": [
+      { "name": "PM-KISAN Official Portal", "url": "https://pmkisan.gov.in" },
+      { "name": "Department of Agriculture & Farmers Welfare", "url": "https://agriwelfare.gov.in" }
+    ],
+    "verificationNote": "Land record seeding and exclusion criteria are verified by the respective State/UT Government before installment release.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ab-pmjay",
+    "name": "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+    "shortName": "Ayushman Bharat PM-JAY",
+    "governmentAuthority": "National Health Authority (NHA), Ministry of Health & Family Welfare, Government of India",
+    "category": "healthcare",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "SECC-identified economically vulnerable families and all Indian senior citizens aged 70+.",
+    "shortDescription": "National public health assurance scheme providing cashless hospitalisation cover for secondary and tertiary care to eligible low-income families and senior citizens aged 70+.",
+    "benefitsSummary": "Up to ₹5,00,000 per family per year for cashless secondary and tertiary hospitalisation at empanelled public and private hospitals.",
+    "benefitAmountDetails": [
+      "Cashless medical and surgical cover up to ₹5 lakh per family per year (family floater basis).",
+      "Covers pre-hospitalisation (up to 3 days) and post-hospitalisation (up to 15 days) diagnostics and medicines.",
+      "Senior citizens aged 70 years and above are eligible under Ayushman Vaya Vandana regardless of income (Aadhaar e-KYC required)."
+    ],
+    "eligibilityRequirements": [
+      "Rural and urban families identified under SECC 2011 deprivation or occupational criteria, or eligible state-converged ration card databases.",
+      "All Indian senior citizens aged 70 years and above under the expanded Ayushman Vaya Vandana category.",
+      "No restriction on family size or age under SECC/state beneficiary lists."
+    ],
+    "exclusionCriteria": [
+      "Families not listed in SECC 2011 or state-converged beneficiary databases (unless aged 70+ under Vaya Vandana).",
+      "State-specific convergence rules apply in states operating joint health schemes (such as Dr. NTR Vaidya Seva in Andhra Pradesh)."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card",
+        "simpleExplanation": "Used for identity verification and Aadhaar e-KYC to issue your Ayushman Card.",
+        "whereToGet": "UIDAI / Nearest Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "Ration Card / Family ID (or PM-JAY Letter)",
+        "simpleExplanation": "Confirms your family members and beneficiary listing in the government database.",
+        "whereToGet": "State Food & Civil Supplies Department / Grama or Ward Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "mobile_number",
+        "name": "Active Mobile Number",
+        "simpleExplanation": "Needed to receive the official OTP during beneficiary check and e-KYC.",
+        "whereToGet": "Personal or family mobile number linked with Aadhaar",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Online via NHA Beneficiary Portal (beneficiary.nha.gov.in), Ayushman App, Common Service Centres (CSC), or Ayushman Mitra desk at any empanelled hospital.",
+    "officialWebsite": "https://beneficiary.nha.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Keep Your Aadhaar and Ration Card Ready",
+        "instruction": "Gather your Aadhaar card, family ration card (or PM-JAY family letter), and an active mobile phone. Never share OTPs with strangers.",
+        "spokenText": "Step 1. Keep your Aadhaar card, family ration card, and an active mobile phone ready.",
+        "portalOrOffice": "At home before applying",
+        "tip": "If you are 70 or older, Aadhaar showing your age is the main requirement for Ayushman Vaya Vandana."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Check Beneficiary Status on NHA Portal",
+        "instruction": "Open beneficiary.nha.gov.in or visit a Common Service Centre / Ayushman Mitra desk and search by state, district, and Aadhaar or Ration Card.",
+        "spokenText": "Step 2. Check your name on beneficiary dot nha dot gov dot in, or ask at your nearest Common Service Centre.",
+        "portalOrOffice": "beneficiary.nha.gov.in or CSC",
+        "tip": "You can also call the official national helpline 14555 to check eligibility."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete Aadhaar e-KYC Verification",
+        "instruction": "Verify your identity through Aadhaar OTP, fingerprint, or face authentication at the portal, Ayushman App, or CSC operator desk.",
+        "spokenText": "Step 3. Complete your Aadhaar e-K-Y-C verification using OTP, fingerprint, or face scan.",
+        "portalOrOffice": "NHA Portal / CSC / Ayushman Mitra"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Download Your Ayushman Card",
+        "instruction": "Once approved, download and print your Ayushman Card from the portal or collect a free printed copy from a government hospital Ayushman Mitra desk.",
+        "spokenText": "Step 4. After approval, download or print your Ayushman Card.",
+        "portalOrOffice": "beneficiary.nha.gov.in / Hospital Desk"
+      },
+      {
+        "stepNumber": 5,
+        "title": "Present Card at an Empanelled Hospital",
+        "instruction": "When hospitalisation is needed, present your Ayushman Card and Aadhaar at the Ayushman Mitra help desk inside an empanelled hospital before admission.",
+        "spokenText": "Step 5. Carry your Ayushman Card to the Ayushman Mitra desk at an empanelled hospital when admission is needed.",
+        "portalOrOffice": "Empanelled Hospital Ayushman Mitra Desk"
+      }
+    ],
+    "officialSources": [
+      { "name": "National Health Authority — PM-JAY", "url": "https://pmjay.gov.in" },
+      { "name": "NHA Beneficiary Portal", "url": "https://beneficiary.nha.gov.in" }
+    ],
+    "verificationNote": "State-level convergence rules and active empanelled hospitals should be confirmed on beneficiary.nha.gov.in or helpline 14555.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "pmay",
+    "name": "Pradhan Mantri Awas Yojana (PMAY — Gramin & Urban 2.0)",
+    "shortName": "PM Awas Yojana",
+    "governmentAuthority": "Ministry of Rural Development (PMAY-G) & Ministry of Housing and Urban Affairs (PMAY-U), Government of India",
+    "category": "housing",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Houseless families and EWS/LIG households living in kutcha or dilapidated houses without a pucca house.",
+    "shortDescription": "National affordable housing mission helping houseless families and households in kutcha homes build a pucca house with basic amenities.",
+    "benefitsSummary": "₹1,20,000 (plain areas) or ₹1,30,000 (hilly/difficult areas) under PMAY-G, or urban housing assistance/interest subsidy under PMAY-U 2.0.",
+    "benefitAmountDetails": [
+      "PMAY-Gramin: ₹1,20,000 in plain areas and ₹1,30,000 in hilly/difficult/IAP areas, released in construction-linked stages.",
+      "PMAY-G households may also receive MGNREGA unskilled labour support and Swachh Bharat Mission toilet assistance where eligible.",
+      "PMAY-Urban 2.0: Assistance for eligible EWS/LIG/MIG urban families without a pucca house under Beneficiary Led Construction or Interest Subsidy verticals (verify current vertical rules on pmaymis.gov.in)."
+    ],
+    "eligibilityRequirements": [
+      "Family must not already own a pucca house anywhere in India.",
+      "Rural (PMAY-G): Houseless families or households living in kutcha homes identified through SECC 2011 / Awaas+ survey and verified by the Gram Sabha.",
+      "Urban (PMAY-U 2.0): EWS (annual income up to ₹3 lakh), LIG (₹3–6 lakh), or eligible MIG urban households meeting notified guidelines."
+    ],
+    "exclusionCriteria": [
+      "Families already owning a pucca house anywhere in India.",
+      "Income-tax payers or households already having availed a central/state housing scheme.",
+      "PMAY-G automatic exclusion criteria (such as motorized four-wheeler ownership or government employees above notified thresholds)."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card (All Adult Family Members)",
+        "simpleExplanation": "Used to verify beneficiary identity and prevent duplicate housing claims.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "Ration Card / MGNREGA Job Card (Rural)",
+        "simpleExplanation": "Confirms family composition and rural household status.",
+        "whereToGet": "Civil Supplies Office / Gram Panchayat",
+        "mandatory": true
+      },
+      {
+        "id": "income_certificate",
+        "name": "Income Certificate (for Urban PMAY-U)",
+        "simpleExplanation": "Verifies EWS / LIG / MIG family income category for urban housing applications.",
+        "whereToGet": "Tahsildar / e-District Portal / Meeseva",
+        "mandatory": false
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Aadhaar-Linked Bank Passbook",
+        "simpleExplanation": "Construction installments are deposited directly into the beneficiary's bank account.",
+        "whereToGet": "Your Bank Branch",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Rural (PMAY-G): Gram Panchayat / Block Office via Awaas+ survey. Urban (PMAY-U 2.0): Online at pmaymis.gov.in, Municipality, or CSC.",
+    "officialWebsite": "https://pmayg.nic.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Check Whether You Apply Under Rural (PMAY-G) or Urban (PMAY-U)",
+        "instruction": "Villages fall under PMAY-Gramin (pmayg.nic.in) via Gram Panchayat, while towns and cities fall under PMAY-Urban 2.0 (pmaymis.gov.in) via Municipality.",
+        "spokenText": "Step 1. Check whether your home is in a village for PMAY Gramin, or in a town or city for PMAY Urban.",
+        "portalOrOffice": "Gram Panchayat or Municipality"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Prepare Family Identity, Bank, and Income Documents",
+        "instruction": "Keep Aadhaar cards of adult family members, ration card, bank passbook, and (for urban areas) an income certificate and house-site proof ready.",
+        "spokenText": "Step 2. Keep Aadhaar cards, ration card, bank passbook, and income or land proof ready.",
+        "portalOrOffice": "At home"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Check Awaas+ List or Submit PMAY-U Application",
+        "instruction": "For rural areas, verify inclusion in the Awaas+ / SECC priority list at your Gram Panchayat. For urban areas, apply online at pmaymis.gov.in or a CSC.",
+        "spokenText": "Step 3. For villages, check the Awaas Plus list at your Gram Panchayat. For cities, apply at pmaymis dot gov dot in.",
+        "portalOrOffice": "Gram Panchayat / pmaymis.gov.in"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Complete Field Inspection and Geo-Tagging",
+        "instruction": "A local official verifies your current house condition and geo-tags the plot before sanctioning assistance.",
+        "spokenText": "Step 4. Cooperate with the local official for site inspection and photo geo-tagging.",
+        "portalOrOffice": "Local Field Verification"
+      },
+      {
+        "stepNumber": 5,
+        "title": "Receive Stage-Wise Bank Installments",
+        "instruction": "Keep your sanction order safe. Funds are released directly to your bank account in milestones as construction progresses.",
+        "spokenText": "Step 5. Keep your sanction receipt safe. Funds are released in stages as construction progresses.",
+        "portalOrOffice": "Direct Bank Transfer (DBT)"
+      }
+    ],
+    "officialSources": [
+      { "name": "PMAY-Gramin Portal", "url": "https://pmayg.nic.in" },
+      { "name": "PMAY-Urban Portal", "url": "https://pmaymis.gov.in" }
+    ],
+    "verificationNote": "PMAY-G requires Gram Sabha / Awaas+ survey verification; confirm active PMAY-U 2.0 application windows on official portals.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "apy",
+    "name": "Atal Pension Yojana (APY)",
+    "shortName": "Atal Pension Yojana",
+    "governmentAuthority": "Pension Fund Regulatory and Development Authority (PFRDA), Ministry of Finance, Government of India",
+    "category": "pension",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Unorganized sector workers and Indian citizens aged 18 to 40 years who are not income-tax payers.",
+    "shortDescription": "Government-guaranteed voluntary retirement pension scheme providing fixed monthly pension of ₹1,000 to ₹5,000 after age 60.",
+    "benefitsSummary": "Guaranteed monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 starting at age 60, with lifelong spouse pension and corpus return to nominee.",
+    "benefitAmountDetails": [
+      "Subscriber chooses a guaranteed monthly pension slab of ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 payable from age 60.",
+      "Monthly contribution depends on joining age and chosen pension slab (lower contributions when joining younger).",
+      "On subscriber's demise, the spouse receives the same lifelong pension; after both, the accumulated corpus is returned to the nominee."
+    ],
+    "eligibilityRequirements": [
+      "Indian citizen aged between 18 and 40 years at the time of enrollment.",
+      "Must hold an active savings bank account or Post Office savings account.",
+      "Must NOT be an income-tax payer (effective October 1, 2022)."
+    ],
+    "exclusionCriteria": [
+      "Citizens below 18 years or above 40 years cannot open a new APY account.",
+      "Individuals who are or have been income-tax payers are ineligible to join since October 1, 2022."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card",
+        "simpleExplanation": "Primary KYC identity and age proof for APY enrollment.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Savings Bank or Post Office Account Details",
+        "simpleExplanation": "Monthly/quarterly/half-yearly contributions are auto-debited from this account.",
+        "whereToGet": "Your Bank Branch or India Post",
+        "mandatory": true
+      },
+      {
+        "id": "mobile_number",
+        "name": "Active Mobile Number",
+        "simpleExplanation": "Used for PRAN alerts, auto-debit reminders, and e-PRAN downloads.",
+        "whereToGet": "Personal mobile number registered with bank",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Enroll through any nationalized/private bank branch, Post Office, net banking/mobile banking app, or online via eNPS (enps.nsdl.com).",
+    "officialWebsite": "https://npscra.proteantech.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Confirm Age (18–40) and Non-Taxpayer Eligibility",
+        "instruction": "Verify that you are between 18 and 40 years old, have a savings bank or post office account, and are not an income-tax payer.",
+        "spokenText": "Step 1. Confirm that your age is between 18 and 40 years and that you do not pay income tax.",
+        "portalOrOffice": "At home"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Choose Your Target Monthly Pension Slab",
+        "instruction": "Decide whether you want ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 monthly pension after age 60, and check the corresponding auto-debit contribution.",
+        "spokenText": "Step 2. Choose your target monthly pension between 1,000 and 5,000 rupees after age 60.",
+        "portalOrOffice": "Bank branch / jansuraksha.gov.in"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Submit APY Enrollment at Bank, Post Office, or Mobile Banking",
+        "instruction": "Fill out the APY Registration Form at your bank branch or Post Office (or apply inside your bank's mobile app) with Aadhaar and nominee details.",
+        "spokenText": "Step 3. Submit the Atal Pension Yojana registration form at your bank, post office, or bank mobile app.",
+        "portalOrOffice": "Bank Branch / Post Office / Bank App"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Save Your PRAN Number and Keep Auto-Debit Balance Ready",
+        "instruction": "Collect your Permanent Retirement Account Number (PRAN) acknowledgement and keep enough balance in your account on auto-debit dates.",
+        "spokenText": "Step 4. Save your PRAN receipt and keep sufficient balance in your bank account for monthly auto-debit.",
+        "portalOrOffice": "npscra.proteantech.in"
+      }
+    ],
+    "officialSources": [
+      { "name": "Jan Suraksha — Atal Pension Yojana", "url": "https://jansuraksha.gov.in" },
+      { "name": "PFRDA / CRA APY Portal", "url": "https://npscra.proteantech.in" }
+    ],
+    "verificationNote": "Contribution charts vary by exact joining age and chosen pension slab; verify exact monthly debit at your bank or jansuraksha.gov.in.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "nsap",
+    "name": "National Social Assistance Programme (NSAP — Old Age, Widow & Disability Pension)",
+    "shortName": "NSAP Central Pension",
+    "governmentAuthority": "Ministry of Rural Development, Government of India",
+    "category": "pension",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Below Poverty Line (BPL) senior citizens (60+), BPL widows (40–79), and BPL persons with severe disabilities (80%+).",
+    "shortDescription": "Central social security pension programme supporting Below Poverty Line (BPL) senior citizens (IGNOAPS), widows (IGNWPS), and persons with severe disabilities (IGNDPS).",
+    "benefitsSummary": "Central monthly pension of ₹200–₹500/month (plus State Government top-ups that vary by state).",
+    "benefitAmountDetails": [
+      "IGNOAPS (Old Age): Central share of ₹200/month for ages 60–79, and ₹500/month for age 80+.",
+      "IGNWPS (Widow Pension): Central share of ₹300/month for BPL widows aged 40–79, rising to ₹500/month at age 80+.",
+      "IGNDPS (Disability): Central share of ₹300/month for BPL persons aged 18–79 with 80%+ severe or multiple disability.",
+      "Most states add a state top-up pension; check your State Social Welfare Department for the combined payout."
+    ],
+    "eligibilityRequirements": [
+      "Household must belong to the Below Poverty Line (BPL) category as prescribed by the Government of India / State Government.",
+      "Age 60 years or above for Indira Gandhi National Old Age Pension (IGNOAPS).",
+      "Widow aged 40 to 79 years for Indira Gandhi National Widow Pension (IGNWPS).",
+      "Must not be receiving a duplicate social security pension under the same category."
+    ],
+    "exclusionCriteria": [
+      "Families above the BPL threshold.",
+      "Beneficiaries already drawing another overlapping government social security pension."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card (with Age Proof)",
+        "simpleExplanation": "Verifies identity, residential address, and age.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "BPL Ration Card / BPL Certificate",
+        "simpleExplanation": "Proves that your household qualifies under Below Poverty Line norms.",
+        "whereToGet": "Civil Supplies Office / Gram Panchayat / Ward Office",
+        "mandatory": true
+      },
+      {
+        "id": "widow_certificate",
+        "name": "Spouse Death Certificate (for Widow Pension)",
+        "simpleExplanation": "Required only when applying under the Widow Pension sub-scheme.",
+        "whereToGet": "Local Registrar of Births & Deaths / Municipality",
+        "mandatory": false
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Bank or Post Office Passbook",
+        "simpleExplanation": "Monthly pension is credited directly into your bank or post office account.",
+        "whereToGet": "Bank Branch or Post Office",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Apply through Gram Panchayat, Block Development Office, Municipality, UMANG app, or State Social Welfare Portal.",
+    "officialWebsite": "https://nsap.nic.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Gather Age, BPL, and Bank Documents",
+        "instruction": "Keep your Aadhaar card, BPL ration card, bank passbook, and passport photos ready. Include spouse death certificate if applying for widow pension.",
+        "spokenText": "Step 1. Keep your Aadhaar card, B-P-L ration card, and bank passbook ready.",
+        "portalOrOffice": "At home"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Visit Local Panchayat, Municipality, or UMANG Portal",
+        "instruction": "Visit your Gram Panchayat, Block Office, or Ward Office, or check your state's social security pension form on UMANG.",
+        "spokenText": "Step 2. Visit your Gram Panchayat, Block Office, or Ward Office to collect the pension form.",
+        "portalOrOffice": "Gram Panchayat / Block Office / UMANG"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Submit Form and Collect Stamped Receipt",
+        "instruction": "Fill in the Old Age, Widow, or Disability pension form with copies of your documents and collect your stamped acknowledgement slip.",
+        "spokenText": "Step 3. Submit the pension application form with document copies and keep your acknowledgement slip.",
+        "portalOrOffice": "Local Welfare Office / CSC"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Field Verification and Status Tracking",
+        "instruction": "After local welfare officer verification and sanction, pension credits monthly. Track status on nsap.nic.in using your sanction order number.",
+        "spokenText": "Step 4. After officer verification, track your pension status on nsap dot nic dot in.",
+        "portalOrOffice": "nsap.nic.in"
+      }
+    ],
+    "officialSources": [
+      { "name": "National Social Assistance Programme (NSAP)", "url": "https://nsap.nic.in" },
+      { "name": "Ministry of Rural Development", "url": "https://rural.nic.in" }
+    ],
+    "verificationNote": "State top-up amounts and application portals differ by state; verify the combined monthly pension with your State Social Welfare Department.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "pmuy",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY — Ujjwala 2.0)",
+    "shortName": "PM Ujjwala Yojana",
+    "governmentAuthority": "Ministry of Petroleum & Natural Gas, Government of India",
+    "category": "livelihood",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Adult women (18+) from poor or deprived households without an existing domestic LPG connection.",
+    "shortDescription": "Clean cooking fuel scheme providing deposit-free domestic LPG connections with free first refill and stove to women in low-income households.",
+    "benefitsSummary": "Deposit-free LPG connection (₹1,600 support for 14.2 kg cylinder) plus free first refill and gas stove.",
+    "benefitAmountDetails": [
+      "Cash assistance of ₹1,600 for a standard 14.2 kg LPG cylinder connection (or ₹1,150 for a 5 kg cylinder).",
+      "Free first LPG refill and free cooking stove (hotplate) provided under Ujjwala 2.0.",
+      "Targeted central LPG refill subsidy credited directly to eligible PMUY beneficiaries' bank accounts (verify current per-cylinder subsidy on pmuy.gov.in)."
+    ],
+    "eligibilityRequirements": [
+      "Applicant must be an adult woman aged 18 years or above.",
+      "Household must not already hold any domestic LPG connection from any Oil Marketing Company.",
+      "Must belong to an eligible deprived category: SC/ST household, PMAY beneficiary, Antyodaya Anna Yojana (AAY), SECC-2011 deprived list, forest dweller, or eligible poor household under the 14-point declaration."
+    ],
+    "exclusionCriteria": [
+      "Households that already have an active domestic LPG connection.",
+      "Applicants under 18 years of age or male applicants."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Applicant Aadhaar Card",
+        "simpleExplanation": "Verifies identity, age (18+), and address for e-KYC.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "Ration Card / Family Composition Proof",
+        "simpleExplanation": "Confirms household members (migrant families may submit self-declaration under Ujjwala 2.0).",
+        "whereToGet": "State Civil Supplies Office / Migrant Self-Declaration Form",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Woman Applicant's Bank Passbook",
+        "simpleExplanation": "Needed to receive LPG refill subsidies via Direct Benefit Transfer.",
+        "whereToGet": "Your Bank Branch",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Apply online at pmuy.gov.in (selecting Indane, Bharatgas, or HP Gas) or submit the Ujjwala 2.0 KYC form at your nearest LPG distributor.",
+    "officialWebsite": "https://pmuy.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Keep Woman Applicant's Aadhaar, Ration Card, and Bank Passbook Ready",
+        "instruction": "Collect Aadhaar cards of adult family members, ration card (or migrant family self-declaration), bank passbook, and passport photo of the woman applicant.",
+        "spokenText": "Step 1. Keep the woman applicant's Aadhaar card, ration card, and bank passbook ready.",
+        "portalOrOffice": "At home"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Apply Online on pmuy.gov.in or Visit Nearest LPG Distributor",
+        "instruction": "Open pmuy.gov.in and choose 'Apply for New Ujjwala 2.0 Connection' with your preferred distributor (Indane, HP Gas, or Bharatgas), or apply in person at the gas agency.",
+        "spokenText": "Step 2. Apply online at pmuy dot gov dot in or visit your nearest Indane, HP Gas, or Bharatgas agency.",
+        "portalOrOffice": "pmuy.gov.in / Local LPG Distributor"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete e-KYC and De-Duplication Check",
+        "instruction": "The distributor verifies Aadhaar e-KYC and checks that no other LPG connection exists in your household.",
+        "spokenText": "Step 3. Complete Aadhaar e-K-Y-C at the gas distributor for household verification.",
+        "portalOrOffice": "LPG Distributor Office"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Receive Free Cylinder, Regulator, Pipe, and Gas Stove",
+        "instruction": "Once approved, collect your deposit-free LPG connection, first filled cylinder, and stove along with your consumer book.",
+        "spokenText": "Step 4. After approval, collect your deposit-free cylinder connection and free stove with your consumer passbook.",
+        "portalOrOffice": "LPG Distributor / Home Delivery"
+      }
+    ],
+    "officialSources": [
+      { "name": "Pradhan Mantri Ujjwala Yojana Portal", "url": "https://pmuy.gov.in" },
+      { "name": "Ministry of Petroleum & Natural Gas", "url": "https://mopng.gov.in" }
+    ],
+    "verificationNote": "Check active Ujjwala 2.0 connection availability and current refill subsidy notifications on pmuy.gov.in or toll-free helpline 1800-266-6696.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "nsp-scholarships",
+    "name": "National Scholarship Portal (NSP) — Central Sector & Merit Scholarships",
+    "shortName": "National Scholarship Portal",
+    "governmentAuthority": "Ministry of Education & Central Ministries, Government of India",
+    "category": "education",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Meritorious school, college, and university students across India enrolled in recognized institutions.",
+    "shortDescription": "Unified Government of India portal for Central Sector college scholarships (CSSS), Pre-Matric scholarships, and Merit-cum-Means support.",
+    "benefitsSummary": "₹12,000/year (graduation) to ₹20,000/year (postgraduation) under Central Sector Scheme of Scholarship (CSSS), plus ministry-specific scholarships.",
+    "benefitAmountDetails": [
+      "Central Sector Scheme of Scholarship for College & University Students (CSSS): ₹12,000/year during graduation (first 3 years) and ₹20,000/year for postgraduation / 4th–5th year professional courses.",
+      "Single unified portal covering scholarships from Ministry of Education, AICTE (Pragati/Saksham), Social Justice, Tribal Affairs, and DEPwD.",
+      "Disbursed directly into the student's Aadhaar-seeded bank account via DBT."
+    ],
+    "eligibilityRequirements": [
+      "Bonafide student enrolled in a recognized school, college, or university listed on NSP (AISHE/UDISE code).",
+      "For CSSS: Must be above 80th percentile in Class 12 board exams with gross parental annual income up to ₹4.5 lakh.",
+      "One-Time Registration (OTR) completed on NSP with Aadhaar Face Authentication / e-KYC."
+    ],
+    "exclusionCriteria": [
+      "Students whose annual family income exceeds the specific scholarship's notified income ceiling.",
+      "Students receiving another overlapping central scholarship for the same academic year."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Student Aadhaar Card",
+        "simpleExplanation": "Required for One-Time Registration (OTR) and Face Authentication e-KYC on NSP.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "educational_certificates",
+        "name": "Previous Exam Marksheet & Bonafide Student Certificate",
+        "simpleExplanation": "Proves your previous academic marks and current enrollment in school or college.",
+        "whereToGet": "Your School, College, or University Office",
+        "mandatory": true
+      },
+      {
+        "id": "income_certificate",
+        "name": "Valid Family Income Certificate",
+        "simpleExplanation": "Confirms family annual income is within the notified scheme ceiling.",
+        "whereToGet": "Tahsildar / Meeseva / e-District Portal",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Student Bank Account (Aadhaar-Seeded)",
+        "simpleExplanation": "Scholarship funds are credited directly via DBT to the student's Aadhaar-linked account.",
+        "whereToGet": "Bank Branch or Post Office",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Online exclusively through scholarships.gov.in using One-Time Registration (OTR) followed by Institute Nodal Officer verification.",
+    "officialWebsite": "https://scholarships.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Keep Student Aadhaar, Marksheet, Income, and Bank Details Ready",
+        "instruction": "Collect your student Aadhaar card, Class 12 or latest marksheet, family income certificate, and your Aadhaar-seeded bank passbook.",
+        "spokenText": "Step 1. Keep your student Aadhaar card, latest marksheet, family income certificate, and bank passbook ready.",
+        "portalOrOffice": "At home / College office"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Generate One-Time Registration (OTR) Number on NSP",
+        "instruction": "Visit scholarships.gov.in and generate your 14-digit OTR ID using the NSP OTR mobile app and Aadhaar FaceRD authentication.",
+        "spokenText": "Step 2. Open scholarships dot gov dot in and complete your One-Time Registration with Aadhaar face verification.",
+        "portalOrOffice": "scholarships.gov.in / NSP OTR App"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Select Eligible Scholarship and Upload Documents",
+        "instruction": "Log in with your OTR ID, enter your institute AISHE/UDISE code, course, and income details, upload clear scans, and click Final Submit.",
+        "spokenText": "Step 3. Log in with your OTR number, select the open scholarship shown for your profile, and submit the form.",
+        "portalOrOffice": "scholarships.gov.in"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Complete Institute Nodal Officer (INO) Verification",
+        "instruction": "Give a printed copy of your submitted form to your college scholarship desk so the Institute Nodal Officer verifies it online.",
+        "spokenText": "Step 4. Submit a printed copy to your college scholarship office for online institute verification.",
+        "portalOrOffice": "School / College Scholarship Desk"
+      }
+    ],
+    "officialSources": [
+      { "name": "National Scholarship Portal (NSP)", "url": "https://scholarships.gov.in" },
+      { "name": "Ministry of Education Scholarships", "url": "https://www.education.gov.in/scholarships" }
+    ],
+    "verificationNote": "Scholarship opening dates, income caps, and renewal rules vary by ministry and academic year; check active deadlines on scholarships.gov.in.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "post-matric-scholarship",
+    "name": "Post-Matric Scholarship Schemes (SC / ST / OBC / EBC / DNT)",
+    "shortName": "Post-Matric Scholarships",
+    "governmentAuthority": "Ministry of Social Justice & Empowerment / Ministry of Tribal Affairs, Government of India (with State Governments)",
+    "category": "education",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Students from SC, ST, OBC, EBC, and DNT communities pursuing Class 11 to PhD courses with family income up to ₹2.5 lakh/year.",
+    "shortDescription": "Centrally Sponsored Post-Matric scholarships providing tuition fee reimbursement and monthly maintenance stipends to marginalized students in higher education.",
+    "benefitsSummary": "Reimbursement of compulsory non-refundable tuition/exam fees plus annual/monthly academic maintenance allowance (hosteller and day-scholar rates).",
+    "benefitAmountDetails": [
+      "Covers compulsory non-refundable institutional fees (tuition, enrollment, exam, and library fees) charged by recognized colleges/universities.",
+      "Provides maintenance allowance for both hostellers and day scholars based on course group (Class 11–12, ITI, Diploma, Degree, Professional, PG, PhD).",
+      "Paid via Direct Benefit Transfer (DBT) directly into the student's Aadhaar-seeded bank account."
+    ],
+    "eligibilityRequirements": [
+      "Student must have passed Class 10 (Matriculation) and be enrolled in a recognized post-matric course (Class 11, 12, ITI, Diploma, Graduation, PG, or PhD).",
+      "Applicant must belong to notified SC, ST, OBC, EBC, or DNT category of their domicile state.",
+      "Total annual parental/family income from all sources must not exceed ₹2,50,000."
+    ],
+    "exclusionCriteria": [
+      "Annual family income above ₹2,50,000.",
+      "Students enrolled in unrecognized institutions or availing another overlapping post-matric scholarship."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Student Aadhaar Card (NPCI Bank-Seeded)",
+        "simpleExplanation": "Mandatory for One-Time Registration and Aadhaar-based DBT scholarship transfer.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "caste_certificate",
+        "name": "Valid Caste / Community Certificate",
+        "simpleExplanation": "Verifies notified SC, ST, OBC, EBC, or DNT status in your domicile state.",
+        "whereToGet": "Tahsildar / Meeseva / e-District Portal",
+        "mandatory": true
+      },
+      {
+        "id": "income_certificate",
+        "name": "Latest Family Income Certificate (≤ ₹2.5 Lakh)",
+        "simpleExplanation": "Issued by revenue authority proving annual family income is within ₹2.5 lakh.",
+        "whereToGet": "Tahsildar / Revenue Department / e-District",
+        "mandatory": true
+      },
+      {
+        "id": "educational_certificates",
+        "name": "Class 10 / Previous Marksheet & College Fee Receipt",
+        "simpleExplanation": "Confirms post-matric admission and institutional fee structure.",
+        "whereToGet": "Your School, College, or University",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Apply via National Scholarship Portal (scholarships.gov.in) or your State Post-Matric Scholarship Portal (e.g., Jnanabhumi in Andhra Pradesh) depending on state onboarding.",
+    "officialWebsite": "https://scholarships.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Confirm Whether Your State Uses NSP or a State Portal",
+        "instruction": "Check scholarships.gov.in or ask your college scholarship desk whether your state routes Post-Matric SC/ST/OBC scholarships through NSP or the state portal (such as Jnanabhumi in AP).",
+        "spokenText": "Step 1. Ask your college scholarship office whether your state processes Post-Matric scholarships on NSP or the state portal.",
+        "portalOrOffice": "scholarships.gov.in / College Desk"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Collect Caste, Income (≤ ₹2.5 Lakh), Aadhaar, and Fee Receipt",
+        "instruction": "Prepare your community certificate, latest annual income certificate, Class 10/previous marksheet, fee receipt, and Aadhaar-seeded student bank account.",
+        "spokenText": "Step 2. Keep your caste certificate, income certificate under 2.5 lakh rupees, marksheet, and Aadhaar-linked bank passbook ready.",
+        "portalOrOffice": "At home / Revenue office"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete OTR and Submit Post-Matric Application",
+        "instruction": "Register with OTR on scholarships.gov.in (or your state portal), fill academic details, upload documents, and save your Application ID.",
+        "spokenText": "Step 3. Complete registration, upload your certificates, submit the application, and keep your application ID.",
+        "portalOrOffice": "scholarships.gov.in / State Portal"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Complete College & District Officer Verification",
+        "instruction": "Submit copies to your college Principal / Nodal Officer so they verify enrollment and forward the claim for DBT disbursement.",
+        "spokenText": "Step 4. Submit a copy to your college principal or scholarship officer for online verification.",
+        "portalOrOffice": "College Nodal Officer / District Welfare Office"
+      }
+    ],
+    "officialSources": [
+      { "name": "National Scholarship Portal (NSP)", "url": "https://scholarships.gov.in" },
+      { "name": "Ministry of Social Justice & Empowerment", "url": "https://socialjustice.gov.in" }
+    ],
+    "verificationNote": "Exact maintenance stipend slabs depend on course group and state implementation; verify active portal and dates with your college scholarship desk.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "pm-vishwakarma",
+    "name": "PM Vishwakarma Yojana",
+    "shortName": "PM Vishwakarma",
+    "governmentAuthority": "Ministry of Micro, Small & Medium Enterprises (MSME), Government of India",
+    "category": "livelihood",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Traditional artisans and craftspeople aged 18+ working with hands and tools across 18 notified family trades.",
+    "shortDescription": "Central Sector scheme supporting traditional artisans and craftspeople (carpenters, blacksmiths, potters, tailors, barbers, weavers, cobblers, and more) with recognition, training, toolkit vouchers, and 5% loans.",
+    "benefitsSummary": "PM Vishwakarma Certificate & ID, ₹500/day training stipend, ₹15,000 toolkit e-voucher, and collateral-free loans up to ₹3 lakh at 5% interest.",
+    "benefitAmountDetails": [
+      "Official PM Vishwakarma Certificate and ID Card recognizing the artisan.",
+      "Basic skill training (5–7 days) and optional advanced training (15+ days) with ₹500/day training stipend.",
+      "Toolkit incentive e-voucher up to ₹15,000 upon completing basic skill training.",
+      "Collateral-free enterprise credit up to ₹3 lakh (₹1 lakh 1st tranche for 18 months + ₹2 lakh 2nd tranche for 30 months) at a concessional 5% interest rate."
+    ],
+    "eligibilityRequirements": [
+      "Self-employed artisan or craftsperson working with hands and tools in one of the 18 notified traditional trades (e.g., carpenter, blacksmith, potter, mason, tailor, barber, cobbler, weaver, washerman, goldsmith).",
+      "Minimum age of 18 years on the date of registration.",
+      "Should not have availed similar central/state self-employment credit schemes (PMEGP, PM SVANidhi, MUDRA) in the last 5 years (verify current repayment exemption rules on pmvishwakarma.gov.in).",
+      "Restricted to one member per family."
+    ],
+    "exclusionCriteria": [
+      "Government employees and their immediate family members.",
+      "Individuals under 18 years of age or working outside the 18 notified traditional trades."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card (Linked to Mobile)",
+        "simpleExplanation": "Mandatory for biometric Aadhaar e-KYC registration at a CSC.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "Ration Card (Family Details)",
+        "simpleExplanation": "Used to verify family members under the one-member-per-family rule.",
+        "whereToGet": "State Civil Supplies Department",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Bank Account Passbook (Aadhaar-Seeded)",
+        "simpleExplanation": "Required for receiving training stipend, digital incentives, and credit support.",
+        "whereToGet": "Your Bank Branch",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Biometric registration through a nearest Common Service Centre (CSC) on pmvishwakarma.gov.in followed by 3-tier Gram Panchayat / ULB, District, and Screening Committee verification.",
+    "officialWebsite": "https://pmvishwakarma.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Check That Your Craft Is Among the 18 Notified Trades",
+        "instruction": "Verify your traditional craft (carpenter, potter, blacksmith, tailor, barber, mason, cobbler, weaver, etc.) on pmvishwakarma.gov.in and keep Aadhaar, mobile, ration card, and bank passbook ready.",
+        "spokenText": "Step 1. Confirm your craft is among the 18 notified traditional trades and keep your Aadhaar, ration card, and bank passbook ready.",
+        "portalOrOffice": "pmvishwakarma.gov.in"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Register via Biometric e-KYC at a Common Service Centre (CSC)",
+        "instruction": "Visit your nearest CSC operator for free registration on pmvishwakarma.gov.in using Aadhaar biometric authentication and submit your trade details.",
+        "spokenText": "Step 2. Visit your nearest Common Service Centre to complete free Aadhaar biometric registration.",
+        "portalOrOffice": "Common Service Centre (CSC)"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete 3-Tier Local & District Verification",
+        "instruction": "Your application is verified by the Gram Panchayat (rural) or Urban Local Body (urban), District Implementation Committee, and Screening Committee.",
+        "spokenText": "Step 3. Wait for verification by your Gram Panchayat or Municipality and District Committee.",
+        "portalOrOffice": "Gram Panchayat / ULB / District Committee"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Attend Skill Training and Claim Toolkit Voucher & Loan",
+        "instruction": "Once approved, download your PM Vishwakarma ID, attend the 5-day training (₹500/day stipend), redeem the ₹15,000 toolkit e-voucher, and optionally apply for the 5% loan.",
+        "spokenText": "Step 4. After approval, attend skill training with a daily stipend, claim your 15,000 rupee toolkit voucher, and apply for the concessional loan if needed.",
+        "portalOrOffice": "Skill Training Centre / Bank"
+      }
+    ],
+    "officialSources": [
+      { "name": "PM Vishwakarma Official Portal", "url": "https://pmvishwakarma.gov.in" },
+      { "name": "Ministry of MSME", "url": "https://msme.gov.in" }
+    ],
+    "verificationNote": "Verify exact trade eligibility and active loan tranche conditions on pmvishwakarma.gov.in or helpline 1800-267-7777.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "pm-svanidhi",
+    "name": "PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)",
+    "shortName": "PM SVANidhi",
+    "governmentAuthority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+    "category": "livelihood",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Street vendors operating in urban and surrounding peri-urban/rural areas holding a vending certificate or ULB recommendation.",
+    "shortDescription": "Central micro-credit scheme empowering urban street vendors with collateral-free working capital loans, 7% interest subsidy, and digital cashback incentives.",
+    "benefitsSummary": "Collateral-free working capital loans in escalating tranches (₹15,000, ₹25,000, and ₹50,000), 7% annual interest subsidy, and up to ₹1,200/year digital cashback.",
+    "benefitAmountDetails": [
+      "Collateral-free working capital micro-loans in progressive tranches upon timely repayment (1st tranche up to ₹15,000, 2nd up to ₹25,000, 3rd up to ₹50,000 — verify latest restructured norms on pmsvanidhi.mohua.gov.in).",
+      "Interest subsidy of 7% per annum credited quarterly directly to the vendor's bank account on regular repayment.",
+      "Digital payment cashback incentives up to ₹1,200 per year for adopting UPI/digital collections."
+    ],
+    "eligibilityRequirements": [
+      "Street vendor actively engaged in vending in urban areas (or surrounding peri-urban/rural areas catering to urban local bodies).",
+      "Must hold a Certificate of Vending (CoV) / Vending Identity Card issued by the Urban Local Body (ULB), OR a Letter of Recommendation (LoR) from the ULB/Town Vending Committee."
+    ],
+    "exclusionCriteria": [
+      "Non-vendors or vendors without ULB vending survey listing / Letter of Recommendation.",
+      "Defaulting borrowers on prior SVANidhi loan tranches (must repay previous tranche to unlock the next)."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card (Linked to Mobile)",
+        "simpleExplanation": "Used for vendor identity verification and OTP login on the PM SVANidhi portal.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "vending_certificate",
+        "name": "Certificate of Vending (CoV) / ULB Letter of Recommendation",
+        "simpleExplanation": "Confirms your status as a verified urban street vendor.",
+        "whereToGet": "Municipal Corporation / Urban Local Body (ULB) / Town Vending Committee",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Active Savings Bank Account & UPI ID",
+        "simpleExplanation": "Used for loan disbursement, interest subsidy, and digital cashback credits.",
+        "whereToGet": "Your Bank Branch",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Apply online at pmsvanidhi.mohua.gov.in, via the PM SVANidhi mobile app, at any Common Service Centre (CSC), or through participating lending institutions / banks.",
+    "officialWebsite": "https://pmsvanidhi.mohua.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Confirm Your Vending Certificate or Request ULB Letter of Recommendation",
+        "instruction": "Check whether you have a Certificate of Vending or Vending ID from your Municipality. If not, apply for a Letter of Recommendation (LoR) through your Urban Local Body.",
+        "spokenText": "Step 1. Keep your Municipal Vending Certificate ready, or request a Letter of Recommendation from your Municipality.",
+        "portalOrOffice": "Municipality / Urban Local Body (ULB)"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Check Vendor Status & Apply on PM SVANidhi Portal",
+        "instruction": "Visit pmsvanidhi.mohua.gov.in or a Common Service Centre (CSC), verify your mobile number with OTP, and submit your Aadhaar and vending details.",
+        "spokenText": "Step 2. Open pmsvanidhi dot mohua dot gov dot in or visit a Common Service Centre to submit your loan application.",
+        "portalOrOffice": "pmsvanidhi.mohua.gov.in / CSC"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Select Preferred Bank or Lending Institution",
+        "instruction": "Choose a nearby participating bank, Regional Rural Bank, or MFI to process your collateral-free working capital loan.",
+        "spokenText": "Step 3. Choose a nearby participating bank to review and sanction your loan.",
+        "portalOrOffice": "Participating Bank / Lender"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Repay Regularly to Earn 7% Subsidy & Next Tranche",
+        "instruction": "Use UPI/QR digital payments for cashback and repay EMIs on time to receive the 7% interest subsidy and qualify for higher loan tranches.",
+        "spokenText": "Step 4. Repay on time and accept digital payments to receive the 7 percent interest subsidy and unlock larger loans.",
+        "portalOrOffice": "Bank Account / UPI"
+      }
+    ],
+    "officialSources": [
+      { "name": "PM SVANidhi Official Portal", "url": "https://pmsvanidhi.mohua.gov.in" },
+      { "name": "Ministry of Housing & Urban Affairs", "url": "https://mohua.gov.in" }
+    ],
+    "verificationNote": "Check active tranche limits and current lending timelines on pmsvanidhi.mohua.gov.in.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "pmfby",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "shortName": "PM Fasal Bima Yojana",
+    "governmentAuthority": "Ministry of Agriculture & Farmers Welfare, Government of India",
+    "category": "farming",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "All farmers — including loanee farmers, non-loanee farmers, tenant farmers, and sharecroppers — growing notified crops.",
+    "shortDescription": "Government-subsidized crop insurance scheme protecting farmers against natural calamities, pests, diseases, and post-harvest crop losses at minimal flat premium rates.",
+    "benefitsSummary": "Comprehensive crop loss insurance at flat farmer premium rates of 2% (Kharif), 1.5% (Rabi), and 5% (commercial/horticultural crops), with remaining premium subsidized by government.",
+    "benefitAmountDetails": [
+      "Farmer pays maximum 2% of sum insured for Kharif food/oilseed crops, 1.5% for Rabi crops, and 5% for annual commercial/horticultural crops.",
+      "Covers prevented sowing, standing crop losses (drought, flood, hailstorm, cyclone, pests), and post-harvest losses.",
+      "Claim payouts are transferred directly into the farmer's Aadhaar-linked bank account via NCIP."
+    ],
+    "eligibilityRequirements": [
+      "All farmers (landowning farmers, sharecroppers, and tenant farmers) growing notified crops in notified areas of participating states.",
+      "Must enroll before the seasonal cut-off date for Kharif or Rabi crops.",
+      "Valid Aadhaar card, bank account, and sowing/land/tenancy proof."
+    ],
+    "exclusionCriteria": [
+      "Crops or districts not notified for the current season in non-participating states (verify active state participation on pmfby.gov.in).",
+      "Enrollment attempted after the seasonal cut-off deadline."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card",
+        "simpleExplanation": "Mandatory for farmer identity verification and DBT claim settlement.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "land_records",
+        "name": "Land Ownership Record (ROR/Passbook) or Tenancy Agreement",
+        "simpleExplanation": "Confirms cultivated land area and crop ownership or tenant cultivation.",
+        "whereToGet": "State Revenue Portal / Village Officer / Landowner Agreement",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Bank Passbook",
+        "simpleExplanation": "Crop insurance claims are credited directly to your bank account.",
+        "whereToGet": "Your Bank Branch",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Enroll online at pmfby.gov.in, via the Crop Insurance Mobile App, at a Common Service Centre (CSC), or through your Kisan Credit Card (KCC) bank branch before seasonal cut-off dates.",
+    "officialWebsite": "https://pmfby.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Verify Notified Crops and Seasonal Cut-Off Date",
+        "instruction": "Check pmfby.gov.in or call Krishi Rakshak helpline 14447 to confirm whether your state, district, and crop are notified for the current Kharif/Rabi season.",
+        "spokenText": "Step 1. Check pmfby dot gov dot in or call helpline 14447 to confirm your crop is notified and check the last date.",
+        "portalOrOffice": "pmfby.gov.in / Helpline 14447"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Keep Aadhaar, Land/Tenancy Proof, and Bank Passbook Ready",
+        "instruction": "Gather your Aadhaar card, land passbook (or tenant agreement), bank passbook, and sowing certificate.",
+        "spokenText": "Step 2. Keep your Aadhaar card, land or tenancy record, bank passbook, and sowing proof ready.",
+        "portalOrOffice": "At home"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Enroll Online, via CSC, or at Your Bank Branch",
+        "instruction": "Register under Farmer Corner on pmfby.gov.in, visit a CSC, or opt in through your cooperative/commercial bank before the deadline and pay the subsidized premium.",
+        "spokenText": "Step 3. Enroll on pmfby dot gov dot in, at a Common Service Centre, or through your bank before the seasonal deadline.",
+        "portalOrOffice": "pmfby.gov.in / CSC / Bank"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Report Localized Crop Loss Within 72 Hours",
+        "instruction": "If hailstorm, inundation, or cyclone damages your crop, report loss within 72 hours via the Crop Insurance App, pmfby.gov.in, or helpline 14447.",
+        "spokenText": "Step 4. If weather damages your crop, report it within 72 hours using the Crop Insurance App or helpline 14447.",
+        "portalOrOffice": "Crop Insurance App / Helpline 14447"
+      }
+    ],
+    "officialSources": [
+      { "name": "PMFBY National Crop Insurance Portal", "url": "https://pmfby.gov.in" },
+      { "name": "Ministry of Agriculture & Farmers Welfare", "url": "https://agriwelfare.gov.in" }
+    ],
+    "verificationNote": "State participation and notified seasonal cut-off dates vary each season; verify active state coverage on pmfby.gov.in or helpline 14447.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ssy",
+    "name": "Sukanya Samriddhi Yojana (SSY)",
+    "shortName": "Sukanya Samriddhi Yojana",
+    "governmentAuthority": "Ministry of Finance (National Savings Institute / India Post), Government of India",
+    "category": "education",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Parents or legal guardians of resident Indian girl children aged up to 10 years.",
+    "shortDescription": "Government-backed small savings scheme helping families build a dedicated higher-education and future savings corpus for a girl child.",
+    "benefitsSummary": "High government-notified compound interest (8.2% p.a. subject to quarterly Ministry of Finance review), tax-exempt maturity, and up to 50% withdrawal at age 18 for higher education.",
+    "benefitAmountDetails": [
+      "Start with as little as ₹250 per financial year (maximum ₹1,50,000 per year); deposits made for 15 years, matures at 21 years from opening.",
+      "Government-notified annual compound interest (8.2% p.a. as notified; reviewed quarterly by Ministry of Finance).",
+      "Up to 50% of the balance can be withdrawn after the girl turns 18 (or passes Class 10) for higher education expenses.",
+      "Exempt-Exempt-Exempt (EEE) tax benefits under Section 80C (under applicable tax regime)."
+    ],
+    "eligibilityRequirements": [
+      "Account must be opened by a parent or legal guardian in the name of a resident Indian girl child below 10 years of age.",
+      "Maximum of two SSY accounts per family (exception allowed for twins or triplets).",
+      "Only one SSY account is permitted per girl child."
+    ],
+    "exclusionCriteria": [
+      "Girl children aged 10 years or older cannot open a new SSY account.",
+      "Non-Resident Indian (NRI) girl children."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "birth_certificate",
+        "name": "Girl Child's Birth Certificate",
+        "simpleExplanation": "Official proof confirming the girl child's date of birth (under 10 years).",
+        "whereToGet": "Municipal Office / Gram Panchayat Registrar of Births",
+        "mandatory": true
+      },
+      {
+        "id": "aadhaar",
+        "name": "Parent / Legal Guardian Aadhaar & PAN",
+        "simpleExplanation": "Required for guardian KYC and account opening at Post Office or bank.",
+        "whereToGet": "UIDAI / Income Tax Department",
+        "mandatory": true
+      },
+      {
+        "id": "photos",
+        "name": "Passport-Size Photographs of Guardian and Child",
+        "simpleExplanation": "Attached to the Sukanya Samriddhi Account Opening Form.",
+        "whereToGet": "Any photo studio",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Open in person at any India Post Office branch or authorized public/private sector bank branch.",
+    "officialWebsite": "https://www.nsiindia.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Keep Girl Child's Birth Certificate and Guardian KYC Ready",
+        "instruction": "Collect the girl child's birth certificate (must be under age 10), parent/guardian's Aadhaar and PAN card, and passport photos.",
+        "spokenText": "Step 1. Keep your daughter's birth certificate and the parent's Aadhaar and PAN card ready.",
+        "portalOrOffice": "At home"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Visit Nearest Post Office or Authorized Bank Branch",
+        "instruction": "Request the Sukanya Samriddhi Account Opening Form (Form-1) at your Post Office or authorized bank branch.",
+        "spokenText": "Step 2. Visit your nearest Post Office or authorized bank branch and ask for the Sukanya Samriddhi opening form.",
+        "portalOrOffice": "India Post / Authorized Bank Branch"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Submit Form with Initial Deposit (Minimum ₹250)",
+        "instruction": "Submit the filled form with document copies and an initial deposit of at least ₹250 (up to ₹1.5 lakh per financial year).",
+        "spokenText": "Step 3. Submit the filled form with an initial deposit starting from 250 rupees.",
+        "portalOrOffice": "India Post / Bank Counter"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Collect Your SSY Passbook and Deposit Annually",
+        "instruction": "Keep the official SSY passbook safely and deposit at least ₹250 every financial year to keep the account active.",
+        "spokenText": "Step 4. Collect your passbook and deposit at least 250 rupees every year to keep the account active.",
+        "portalOrOffice": "India Post / Bank Branch"
+      }
+    ],
+    "officialSources": [
+      { "name": "National Savings Institute (Ministry of Finance)", "url": "https://www.nsiindia.gov.in" },
+      { "name": "India Post — Sukanya Samriddhi Account", "url": "https://www.indiapost.gov.in" }
+    ],
+    "verificationNote": "Interest rates are reviewed quarterly by the Ministry of Finance; verify the prevailing rate on nsiindia.gov.in or indiapost.gov.in.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "pmmvy",
+    "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY 2.0)",
+    "shortName": "PM Matru Vandana Yojana",
+    "governmentAuthority": "Ministry of Women & Child Development, Government of India",
+    "category": "healthcare",
+    "governmentLevel": "central",
+    "applicableStates": ["ALL"],
+    "targetBeneficiaries": "Eligible pregnant women and lactating mothers from socially and economically disadvantaged sections.",
+    "shortDescription": "Central maternity benefit scheme providing direct cash support for nutrition and wage compensation during pregnancy and childbirth.",
+    "benefitsSummary": "₹5,000 in two installments for the first living child, and ₹6,000 in one installment for a second child if the second child is a girl (under PMMVY 2.0).",
+    "benefitAmountDetails": [
+      "First living child: ₹5,000 paid in two DBT installments (₹3,000 after pregnancy registration & antenatal check-up + ₹2,000 after birth registration & first vaccination cycle).",
+      "Second child (only if a girl child): ₹6,000 paid in a single DBT installment after birth registration and vaccination.",
+      "Direct transfer to the beneficiary's Aadhaar-seeded bank or post office account."
+    ],
+    "eligibilityRequirements": [
+      "Pregnant or lactating woman aged 19 years or above (verify state-notified age/marginalized category norms on pmmvy.wcd.gov.in).",
+      "Belongs to an eligible socially/economically disadvantaged category under PMMVY 2.0 (such as SC/ST, net family income below ₹8 lakh, BPL/NFSA ration card holder, PM-JAY beneficiary, MGNREGA job card holder, or PwD).",
+      "Pregnancy registered at an Anganwadi Centre (AWC) or approved government health facility."
+    ],
+    "exclusionCriteria": [
+      "Women in regular employment with Central/State Government or PSUs receiving paid maternity leave.",
+      "Households outside PMMVY 2.0 notified disadvantaged eligibility categories."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Beneficiary Aadhaar Card (Bank-Seeded)",
+        "simpleExplanation": "Required for registration and Direct Benefit Transfer.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "mcp_card",
+        "name": "Mother & Child Protection (MCP) Card",
+        "simpleExplanation": "Records pregnancy registration, antenatal check-ups, delivery, and child immunization.",
+        "whereToGet": "Local Anganwadi Centre (AWC) or Primary Health Centre (PHC)",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "Eligibility Proof (Ration Card / Income / Caste / PM-JAY Card)",
+        "simpleExplanation": "Confirms eligibility under PMMVY 2.0 disadvantaged category norms.",
+        "whereToGet": "State Revenue / Civil Supplies / Health Authority",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Beneficiary's Own Bank or Post Office Account",
+        "simpleExplanation": "Maternity benefit is paid strictly into the mother's Aadhaar-seeded account.",
+        "whereToGet": "Your Bank Branch or India Post",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Register through your local Anganwadi Worker (AWW), ASHA worker, or online via Citizen Login on pmmvy.wcd.gov.in / UMANG app.",
+    "officialWebsite": "https://pmmvy.wcd.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Register Pregnancy Early at Anganwadi or PHC",
+        "instruction": "Visit your nearest Anganwadi Centre (AWC) or Primary Health Centre early in pregnancy to obtain your Mother & Child Protection (MCP) Card.",
+        "spokenText": "Step 1. Register your pregnancy early at your local Anganwadi Centre or Primary Health Centre to get your M-C-P card.",
+        "portalOrOffice": "Anganwadi Centre / PHC"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Submit PMMVY Application via Anganwadi Worker or Portal",
+        "instruction": "Submit your Aadhaar, MCP card, eligibility proof, and Aadhaar-seeded bank details through the Anganwadi/ASHA worker or online at pmmvy.wcd.gov.in.",
+        "spokenText": "Step 2. Submit your PMMVY form through your Anganwadi worker or online at pmmvy dot wcd dot gov dot in.",
+        "portalOrOffice": "Anganwadi Centre / pmmvy.wcd.gov.in"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete Antenatal Check-Up & Child Immunization Updates",
+        "instruction": "Complete at least one antenatal check-up for the first installment, and register the birth plus first vaccine cycle for the second installment.",
+        "spokenText": "Step 3. Complete your antenatal check-up and child birth registration and vaccines to trigger each installment.",
+        "portalOrOffice": "PHC / Anganwadi Centre"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Track Payment Status Online",
+        "instruction": "Check payment status on pmmvy.wcd.gov.in or via helpline 14408.",
+        "spokenText": "Step 4. Track your maternity benefit credit on pmmvy dot wcd dot gov dot in or call helpline 14408.",
+        "portalOrOffice": "pmmvy.wcd.gov.in / Helpline 14408"
+      }
+    ],
+    "officialSources": [
+      { "name": "PMMVY Official Portal", "url": "https://pmmvy.wcd.gov.in" },
+      { "name": "Ministry of Women & Child Development", "url": "https://wcd.nic.in" }
+    ],
+    "verificationNote": "Verify exact PMMVY 2.0 eligibility category documents and timelines on pmmvy.wcd.gov.in or with your local Anganwadi worker.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ap-ntr-bharosa",
+    "name": "NTR Bharosa Pension Scheme (Andhra Pradesh)",
+    "shortName": "NTR Bharosa Pension (AP)",
+    "governmentAuthority": "Society for Elimination of Rural Poverty (SERP), Government of Andhra Pradesh",
+    "category": "pension",
+    "governmentLevel": "state",
+    "applicableStates": ["Andhra Pradesh"],
+    "targetBeneficiaries": "BPL senior citizens (60+), widows (18+), persons with disabilities, single women, weavers, fishermen, and chronic-care patients in Andhra Pradesh.",
+    "shortDescription": "Andhra Pradesh State Government social security pension delivering enhanced monthly financial support to senior citizens, widows, persons with disabilities, and vulnerable groups.",
+    "benefitsSummary": "Monthly pension of ₹4,000 for Old Age, Widow, Single Woman, Weaver & Fisherman categories; ₹6,000 for PwD (40%+); ₹10,000–₹15,000 for notified bedridden/chronic-care categories.",
+    "benefitAmountDetails": [
+      "Old Age, Widow, Weavers, Toddy Tappers, Fishermen, Single Women, Traditional Cobblers, and ART beneficiaries: ₹4,000/month.",
+      "Persons with Disabilities (PwD — certified 40%+): ₹6,000/month.",
+      "Notified chronic kidney/dialysis patients: ₹10,000/month; completely bedridden/multi-deformity categories: ₹15,000/month (subject to medical board certification).",
+      "Disbursed monthly at the doorstep by Grama/Ward Sachivalayam functionaries."
+    ],
+    "eligibilityRequirements": [
+      "Permanent resident of Andhra Pradesh belonging to a BPL / eligible low-income household (valid AP Rice Card).",
+      "Old Age Pension: Age 60 years or above (50+ for notified ST/vulnerable sub-categories per AP SERP guidelines).",
+      "Widow Pension: Widowed woman aged 18 years or above with valid spouse death certificate.",
+      "Household must pass AP SERP six-step validation (income, landholding, electricity usage, tax, four-wheeler, and government job checks)."
+    ],
+    "exclusionCriteria": [
+      "Residents of states other than Andhra Pradesh.",
+      "Families with a government employee/pensioner (except notified exemptions) or income-tax payers.",
+      "Households exceeding AP SERP land, electricity, or four-wheeler ownership limits.",
+      "Already receiving another state social security pension under the one-pension-per-family rule (specific disability exemptions apply)."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card (Andhra Pradesh Address)",
+        "simpleExplanation": "Verifies your identity, age, and residence in Andhra Pradesh.",
+        "whereToGet": "UIDAI / Village or Ward Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "Andhra Pradesh Rice Card (BPL Ration Card)",
+        "simpleExplanation": "Confirms BPL household status and family members in AP Civil Supplies records.",
+        "whereToGet": "Grama / Ward Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "widow_certificate",
+        "name": "Spouse Death Certificate (for Widow Pension)",
+        "simpleExplanation": "Official proof required when applying under the Widow Pension category.",
+        "whereToGet": "Grama / Ward Sachivalayam / Municipal Registrar",
+        "mandatory": false
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Bank or Post Office Passbook",
+        "simpleExplanation": "Used for beneficiary record verification and backup disbursement.",
+        "whereToGet": "Your Bank Branch",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Apply in person at your nearest Grama Sachivalayam (rural) or Ward Sachivalayam (urban) in Andhra Pradesh; submitted on the AP SERP SSPensions portal.",
+    "officialWebsite": "https://sspensions.ap.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Keep Aadhaar, AP Rice Card, and Supporting Certificates Ready",
+        "instruction": "Collect your Aadhaar card, Andhra Pradesh Rice Card, bank passbook, and photos. Include spouse death certificate if applying for Widow Pension.",
+        "spokenText": "Step 1. Keep your Aadhaar card, Andhra Pradesh Rice Card, and bank passbook ready.",
+        "portalOrOffice": "At home"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Visit Your Local Grama or Ward Sachivalayam",
+        "instruction": "Go to your nearest Grama Sachivalayam (village) or Ward Sachivalayam (town/city) and meet the Welfare Assistant or Digital Assistant.",
+        "spokenText": "Step 2. Visit your nearest Grama Sachivalayam or Ward Sachivalayam and meet the Welfare Assistant.",
+        "portalOrOffice": "Grama / Ward Sachivalayam (Andhra Pradesh)"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete Pension Form & Six-Step Validation",
+        "instruction": "The Digital Assistant enters your details on sspensions.ap.gov.in and runs the mandatory six-step eligibility check.",
+        "spokenText": "Step 3. Ask the Digital Assistant to submit your NTR Bharosa form and complete six-step validation.",
+        "portalOrOffice": "sspensions.ap.gov.in (via Sachivalayam)"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Collect Receipt and Track Sanction",
+        "instruction": "Collect your printed acknowledgement slip with Application ID. Once sanctioned by MPDO/Municipal Commissioner, pension is delivered at the start of each month.",
+        "spokenText": "Step 4. Keep your acknowledgement receipt safely. After sanction, your monthly pension is delivered at the start of each month.",
+        "portalOrOffice": "MPDO / Municipal Office / sspensions.ap.gov.in"
+      }
+    ],
+    "officialSources": [
+      { "name": "AP SERP — NTR Bharosa Social Security Pensions", "url": "https://sspensions.ap.gov.in" },
+      { "name": "Grama & Ward Sachivalayam Portal", "url": "https://gramawardsachivalayam.ap.gov.in" }
+    ],
+    "verificationNote": "New pension sanction windows and six-step validation thresholds are governed by active Andhra Pradesh Government Orders — confirm active dates at your Sachivalayam.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ap-aarogyasri",
+    "name": "Dr. NTR Vaidya Seva Scheme (formerly Dr. YSR Aarogyasri) — Andhra Pradesh",
+    "shortName": "Dr. NTR Vaidya Seva (AP)",
+    "governmentAuthority": "Dr. NTR Vaidya Seva Trust, Department of Health, Medical & Family Welfare, Government of Andhra Pradesh",
+    "category": "healthcare",
+    "governmentLevel": "state",
+    "applicableStates": ["Andhra Pradesh"],
+    "targetBeneficiaries": "AP Rice Card holders and low/middle-income families in Andhra Pradesh with annual household income up to ₹5 lakh.",
+    "shortDescription": "Andhra Pradesh flagship cashless healthcare scheme providing secondary and tertiary hospital treatment at empanelled network hospitals, converged with Ayushman Bharat PM-JAY.",
+    "benefitsSummary": "Cashless hospitalisation coverage up to ₹25,00,000 per family per year across notified specialty medical and surgical procedures at empanelled hospitals.",
+    "benefitAmountDetails": [
+      "Cashless medical and surgical hospital cover up to ₹25 lakh per family per year across empanelled government and private network hospitals.",
+      "Converged with Ayushman Bharat PM-JAY in Andhra Pradesh for seamless state + central health protection.",
+      "Covers thousands of notified secondary and tertiary specialty procedures (verify latest active package list on drntrvaidyaseva.ap.gov.in)."
+    ],
+    "eligibilityRequirements": [
+      "Permanent resident of Andhra Pradesh.",
+      "Valid Andhra Pradesh Rice Card / Dr. NTR Vaidya Seva Health Card, OR household annual income up to ₹5,00,000 meeting state land/asset criteria.",
+      "Family member e-KYC verified in Grama/Ward Sachivalayam records."
+    ],
+    "exclusionCriteria": [
+      "Residents outside Andhra Pradesh.",
+      "Families with annual income exceeding ₹5,00,000 or exceeding state landholding/tax/asset thresholds.",
+      "Non-notified procedures or admissions at non-empanelled private hospitals."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card (Patient & Family Head)",
+        "simpleExplanation": "Required for e-KYC verification at Sachivalayam and the hospital Vaidya Mitra desk.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "AP Rice Card or Dr. NTR Vaidya Seva Health Card",
+        "simpleExplanation": "Primary proof of family eligibility for cashless hospital treatment.",
+        "whereToGet": "Grama / Ward Sachivalayam / drntrvaidyaseva.ap.gov.in",
+        "mandatory": true
+      },
+      {
+        "id": "income_certificate",
+        "name": "Income Certificate (if applying without Rice Card)",
+        "simpleExplanation": "Proves annual household income is ₹5 lakh or below.",
+        "whereToGet": "Grama / Ward Sachivalayam / Meeseva",
+        "mandatory": false
+      }
+    ],
+    "applicationMethod": "Health card issuance & e-KYC via Grama/Ward Sachivalayam or official portal; cashless admission via Vaidya Mitra / Aarogya Mitra desk at empanelled hospitals (Helpline 104).",
+    "officialWebsite": "https://drntrvaidyaseva.ap.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Verify Your AP Rice Card or Health Card Status",
+        "instruction": "Keep Aadhaar and AP Rice Card ready and check your family's active Dr. NTR Vaidya Seva Health Card at your Grama/Ward Sachivalayam or drntrvaidyaseva.ap.gov.in.",
+        "spokenText": "Step 1. Keep your Aadhaar and Andhra Pradesh Rice Card ready and check your health card status at your Sachivalayam.",
+        "portalOrOffice": "Grama / Ward Sachivalayam / drntrvaidyaseva.ap.gov.in"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Enroll or Update Family e-KYC (If Card Not Yet Issued)",
+        "instruction": "If you do not have a health card and your family income is up to ₹5 lakh/year, apply with Aadhaar and income certificate at your Sachivalayam.",
+        "spokenText": "Step 2. If you do not have a health card yet, apply with Aadhaar and income proof at your local Sachivalayam.",
+        "portalOrOffice": "Grama / Ward Sachivalayam"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Locate an Empanelled Network Hospital",
+        "instruction": "Confirm your hospital and specialty procedure are empanelled by checking drntrvaidyaseva.ap.gov.in or calling the 24x7 AP helpline 104.",
+        "spokenText": "Step 3. Check empanelled hospitals on drntrvaidyaseva dot ap dot gov dot in or call helpline 104.",
+        "portalOrOffice": "drntrvaidyaseva.ap.gov.in / Helpline 104"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Visit Vaidya Mitra Desk Before Admission",
+        "instruction": "Show your Health Card, Rice Card, and Aadhaar at the hospital's Vaidya Mitra / Aarogya Mitra help desk for cashless pre-authorisation.",
+        "spokenText": "Step 4. Present your health card and Aadhaar at the hospital Vaidya Mitra desk for cashless pre-authorisation.",
+        "portalOrOffice": "Empanelled Network Hospital Desk"
+      }
+    ],
+    "officialSources": [
+      { "name": "Dr. NTR Vaidya Seva Trust (AP)", "url": "https://drntrvaidyaseva.ap.gov.in" },
+      { "name": "AP Health, Medical & Family Welfare Department", "url": "https://hmfw.ap.gov.in" }
+    ],
+    "verificationNote": "Operating under Dr. NTR Vaidya Seva Trust (formerly Dr. YSR Aarogyasri); verify active empanelled hospitals and procedure coverage on drntrvaidyaseva.ap.gov.in or helpline 104.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ap-annadata-sukhibhava",
+    "name": "Annadata Sukhibhava – PM Kisan (Andhra Pradesh)",
+    "shortName": "Annadata Sukhibhava (AP)",
+    "governmentAuthority": "Department of Agriculture, Government of Andhra Pradesh",
+    "category": "farming",
+    "governmentLevel": "state",
+    "applicableStates": ["Andhra Pradesh"],
+    "targetBeneficiaries": "Eligible landholding farmer families in Andhra Pradesh registered in Webland / PM-KISAN records.",
+    "shortDescription": "Andhra Pradesh flagship farmer investment assistance scheme converged with Central PM-KISAN, replacing erstwhile YSR Rythu Bharosa.",
+    "benefitsSummary": "Combined ₹20,000 per year per eligible farmer family (₹14,000 Andhra Pradesh state top-up + ₹6,000 Central PM-KISAN) disbursed via DBT.",
+    "benefitAmountDetails": [
+      "Total ₹20,000/year per eligible farmer family combining ₹14,000 state assistance and ₹6,000 Central PM-KISAN support.",
+      "Credited directly into the farmer's Aadhaar-seeded (NPCI DBT) bank account in notified seasonal installments.",
+      "Tenant farmer (CCRC) coverage and exact seasonal installment dates require confirmation against the latest AP Government Order at your Rythu Seva Kendra."
+    ],
+    "eligibilityRequirements": [
+      "Permanent farmer family resident in Andhra Pradesh.",
+      "Cultivable agricultural land recorded in AP Webland (ROR 1B / Adangal) and aligned with PM-KISAN eligibility.",
+      "Completed e-KYC, e-Crop booking, and active NPCI Aadhaar-bank seeding."
+    ],
+    "exclusionCriteria": [
+      "Farmers residing outside Andhra Pradesh.",
+      "Income-tax payers, serving/retired government employees (above notified exclusions), and constitutional post holders per PM-KISAN aligned rules."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card (Linked to Mobile & Bank)",
+        "simpleExplanation": "Mandatory for e-KYC and beneficiary status lookup on the portal.",
+        "whereToGet": "UIDAI / Sachivalayam Aadhaar Counter",
+        "mandatory": true
+      },
+      {
+        "id": "land_records",
+        "name": "AP Pattadar Passbook / Webland 1B Record",
+        "simpleExplanation": "Proves cultivable landholding in Andhra Pradesh revenue records.",
+        "whereToGet": "Meebhoomi Portal (meebhoomi.ap.gov.in) / Village Revenue Officer",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Bank Passbook (NPCI Aadhaar-Seeded)",
+        "simpleExplanation": "Direct Benefit Transfer installments are routed through NPCI Aadhaar mapping.",
+        "whereToGet": "Your Bank Branch",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Beneficiary verification, Webland/e-Crop linking, and status tracking via annadathasukhibhava.ap.gov.in or your village Rythu Seva Kendra (RSK).",
+    "officialWebsite": "https://annadathasukhibhava.ap.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Verify Webland 1B Land Record and PM-KISAN Registration",
+        "instruction": "Confirm your land ownership is accurately updated in AP Webland / Meebhoomi and that your PM-KISAN e-KYC is complete.",
+        "spokenText": "Step 1. Verify your land record on Meebhoomi and confirm your PM-KISAN e-K-Y-C is complete.",
+        "portalOrOffice": "Meebhoomi / Village Revenue Officer"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Check Status on Annadata Sukhibhava Portal",
+        "instruction": "Open annadathasukhibhava.ap.gov.in and select 'Know Your Status' using your Aadhaar number, or visit your village Rythu Seva Kendra (RSK).",
+        "spokenText": "Step 2. Check your beneficiary status on annadathasukhibhava dot ap dot gov dot in or at your village Rythu Seva Kendra.",
+        "portalOrOffice": "annadathasukhibhava.ap.gov.in / Rythu Seva Kendra"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete e-Crop Booking & Grievance Correction (If Needed)",
+        "instruction": "Ensure your Village Agriculture Assistant completes seasonal e-Crop booking and resolves any land/Aadhaar mismatch in the grievance window.",
+        "spokenText": "Step 3. Complete seasonal e-Crop booking with your Village Agriculture Assistant and fix any record mismatch.",
+        "portalOrOffice": "Rythu Seva Kendra (RSK)"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Confirm NPCI Bank Seeding for DBT Installments",
+        "instruction": "Verify with your bank that NPCI Aadhaar mapping is active so both state and central installments credit without failure.",
+        "spokenText": "Step 4. Confirm NPCI Aadhaar seeding with your bank so installments credit smoothly.",
+        "portalOrOffice": "Your Bank Branch"
+      }
+    ],
+    "officialSources": [
+      { "name": "Annadata Sukhibhava Official Portal (AP)", "url": "https://annadathasukhibhava.ap.gov.in" },
+      { "name": "AP Department of Agriculture", "url": "https://apagrisnet.gov.in" }
+    ],
+    "verificationNote": "Requires official verification for exact seasonal release schedules and tenant farmer (CCRC) eligibility guidelines at your local Rythu Seva Kendra.",
+    "requiresFurtherVerification": true,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ap-ntr-housing",
+    "name": "Andhra Pradesh Housing Assistance Scheme (APSHCL / NTR Housing & PMAY Convergence)",
+    "shortName": "AP Housing Scheme (APSHCL)",
+    "governmentAuthority": "Andhra Pradesh State Housing Corporation Limited (APSHCL), Government of Andhra Pradesh",
+    "category": "housing",
+    "governmentLevel": "state",
+    "applicableStates": ["Andhra Pradesh"],
+    "targetBeneficiaries": "Houseless BPL / EWS / LIG permanent resident families in rural and urban Andhra Pradesh.",
+    "shortDescription": "Andhra Pradesh state housing programme converged with Central PMAY to assist houseless and economically weaker families construct permanent pucca houses.",
+    "benefitsSummary": "Milestone-linked pucca house construction financial assistance combining Central PMAY allocations with AP State Housing subsidies (verify exact current subsidy slab at APSHCL / Sachivalayam).",
+    "benefitAmountDetails": [
+      "Financial assistance and construction subsidies released in verified physical milestones directly to the beneficiary's bank account.",
+      "Integrated with PMAY-Gramin / PMAY-Urban allocations and community civic amenities (water, power, approach roads) in approved layouts.",
+      "Exact state top-up subsidy slabs (including additional SC/ST/BC support) and active sanction lists require official verification on aphousing.ap.gov.in."
+    ],
+    "eligibilityRequirements": [
+      "Permanent resident of Andhra Pradesh aged 18 years or above.",
+      "Belongs to EWS/LIG/BPL household (valid AP White Rice Card / income within notified rural/urban PMAY-APSHCL limits).",
+      "Neither the applicant nor family members own a pucca house anywhere in India."
+    ],
+    "exclusionCriteria": [
+      "Residents outside Andhra Pradesh.",
+      "Families already owning a pucca house or having previously availed a central/state housing scheme.",
+      "Families with regular government employees or income-tax payers (per notified norms)."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card (Applicant & Family Members)",
+        "simpleExplanation": "Verifies applicant identity and prevents duplicate housing allotments.",
+        "whereToGet": "UIDAI / Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "Andhra Pradesh Rice Card (BPL)",
+        "simpleExplanation": "Confirms economically weaker household eligibility in Andhra Pradesh.",
+        "whereToGet": "Grama / Ward Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "income_certificate",
+        "name": "Income & Caste Certificate (if applicable)",
+        "simpleExplanation": "Used to confirm EWS/LIG income bracket and category-specific state subsidy eligibility.",
+        "whereToGet": "Grama / Ward Sachivalayam / Meeseva",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Bank Passbook & House-Site Patta (if available)",
+        "simpleExplanation": "Needed for milestone DBT payments and plot verification.",
+        "whereToGet": "Bank Branch / Local Revenue Office",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Apply or verify beneficiary sanction lists at your Grama/Ward Sachivalayam, Municipal Office, or via the APSHCL portal (aphousing.ap.gov.in).",
+    "officialWebsite": "https://aphousing.ap.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Keep Aadhaar, AP Rice Card, Income Proof, and Bank Passbook Ready",
+        "instruction": "Gather Aadhaar cards of adult family members, AP White Rice Card, income certificate, bank passbook, and any existing house-site patta.",
+        "spokenText": "Step 1. Keep your Aadhaar card, Andhra Pradesh Rice Card, income certificate, and bank passbook ready.",
+        "portalOrOffice": "At home"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Check Active Housing Sanction Window at Grama/Ward Sachivalayam",
+        "instruction": "Visit your Grama or Ward Sachivalayam Engineering/Housing Assistant to check active PMAY-APSHCL enrollment windows and current state subsidy norms.",
+        "spokenText": "Step 2. Visit your Grama or Ward Sachivalayam to check active housing applications and current subsidy rules.",
+        "portalOrOffice": "Grama / Ward Sachivalayam"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete Field Verification & Geo-Tagging",
+        "instruction": "The Housing Assistant inspects your current dwelling/site and completes photo geo-tagging for district approval.",
+        "spokenText": "Step 3. Complete site verification and geo-tagging with the local Housing Assistant.",
+        "portalOrOffice": "APSHCL Field Verification"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Track Beneficiary & Stage Payment Status on APSHCL Portal",
+        "instruction": "Track your sanction and stage-wise construction payments on aphousing.ap.gov.in using your district, mandal, and Aadhaar/beneficiary ID.",
+        "spokenText": "Step 4. Track your sanction and stage payments on aphousing dot ap dot gov dot in.",
+        "portalOrOffice": "aphousing.ap.gov.in"
+      }
+    ],
+    "officialSources": [
+      { "name": "AP State Housing Corporation Limited (APSHCL)", "url": "https://aphousing.ap.gov.in" },
+      { "name": "PMAY Official Portal", "url": "https://pmaymis.gov.in" }
+    ],
+    "verificationNote": "Requires official verification: exact AP state top-up subsidy amounts, current scheme nomenclature, and active beneficiary enrollment dates must be confirmed on aphousing.ap.gov.in or at your Grama/Ward Sachivalayam.",
+    "requiresFurtherVerification": true,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ap-vidya-deevena",
+    "name": "Andhra Pradesh Post-Matric Tuition Fee Reimbursement — Vidya Deevena (RTF via Jnanabhumi)",
+    "shortName": "AP Vidya Deevena (RTF)",
+    "governmentAuthority": "Social Welfare & Allied Departments (Jnanabhumi), Government of Andhra Pradesh",
+    "category": "education",
+    "governmentLevel": "state",
+    "applicableStates": ["Andhra Pradesh"],
+    "targetBeneficiaries": "Eligible SC, ST, BC, EBC, Kapu, Minority, and PwD college students in Andhra Pradesh with family income under ₹2.5 lakh.",
+    "shortDescription": "Andhra Pradesh post-matric Reimbursement of Tuition Fee (RTF) scheme processed through Jnanabhumi supporting higher-education students in ITI, Polytechnic, Degree, Engineering, and PG courses.",
+    "benefitsSummary": "100% reimbursement of eligible tuition, special, and examination fees for notified post-matric courses in Andhra Pradesh (verify current payment routing and naming updates on jnanabhumi.ap.gov.in).",
+    "benefitAmountDetails": [
+      "Covers 100% of government-approved tuition, special, and examination fees for ITI, Polytechnic, Degree, Engineering, Medicine, and PG courses.",
+      "Processed through the official Andhra Pradesh Jnanabhumi Post-Matric Scholarship portal (jnanabhumi.ap.gov.in).",
+      "Note: Verify the latest Andhra Pradesh Government Order regarding whether current-cycle RTF funds are credited to the mother's account or directly to the college account."
+    ],
+    "eligibilityRequirements": [
+      "Permanent resident of Andhra Pradesh belonging to SC, ST, BC, EBC, Kapu, Minority, or Differently Abled categories.",
+      "Enrolled in a recognized post-matric course (ITI, Polytechnic, Degree, Engineering, PG) under convenor quota in Andhra Pradesh.",
+      "Annual family income must be below ₹2,50,000, with mandatory minimum 75% college attendance.",
+      "Family must meet AP Jnanabhumi landholding, tax, and government-employee exclusion norms."
+    ],
+    "exclusionCriteria": [
+      "Students from states other than Andhra Pradesh or studying under management/private university quotas not covered by state norms.",
+      "Family annual income exceeding ₹2.5 lakh, income-tax payers, or families with regular government employees."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Student & Mother Aadhaar Cards",
+        "simpleExplanation": "Required for biometric e-KYC authentication on Jnanabhumi.",
+        "whereToGet": "UIDAI / Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "income_certificate",
+        "name": "Valid Income Certificate / AP Rice Card (≤ ₹2.5 Lakh)",
+        "simpleExplanation": "Verifies family annual income is under ₹2.5 lakh.",
+        "whereToGet": "Grama / Ward Sachivalayam / Meeseva",
+        "mandatory": true
+      },
+      {
+        "id": "caste_certificate",
+        "name": "Integrated Caste / Community Certificate",
+        "simpleExplanation": "Confirms eligible SC/ST/BC/EBC/Kapu/Minority/PwD category.",
+        "whereToGet": "Grama / Ward Sachivalayam / Meeseva",
+        "mandatory": true
+      },
+      {
+        "id": "educational_certificates",
+        "name": "College Admission Allotment Order, Previous Marksheet & Bank Passbook",
+        "simpleExplanation": "Confirms convenor-quota enrollment and linked bank details.",
+        "whereToGet": "College Office & Bank Branch",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Submit Jnanabhumi Scholarship Application Form (JSAF) through your college Principal / Scholarship Desk and complete biometric authentication at Grama/Ward Sachivalayam or college.",
+    "officialWebsite": "https://jnanabhumi.ap.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Keep Aadhaar, Caste, Income, and College Allotment Documents Ready",
+        "instruction": "Collect student and mother Aadhaar cards, caste certificate, AP Rice Card/income certificate (under ₹2.5 lakh), admission allotment order, and bank details.",
+        "spokenText": "Step 1. Keep student and mother Aadhaar cards, caste and income certificates, and your college admission order ready.",
+        "portalOrOffice": "At home"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Submit JSAF Form at Your College Scholarship Desk",
+        "instruction": "Fill out the Jnanabhumi Scholarship Application Form (JSAF) and hand it to your college Principal / Scholarship Officer for online entry on jnanabhumi.ap.gov.in.",
+        "spokenText": "Step 2. Submit the Jnanabhumi application form at your college scholarship office.",
+        "portalOrOffice": "College Principal / Scholarship Desk"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete Biometric Authentication & Six-Step Validation",
+        "instruction": "Complete Aadhaar biometric authentication at your college or Grama/Ward Sachivalayam and verify your six-step eligibility check.",
+        "spokenText": "Step 3. Complete biometric authentication at your college or local Sachivalayam.",
+        "portalOrOffice": "College / Grama or Ward Sachivalayam"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Track Verification & Fee Release on Jnanabhumi",
+        "instruction": "Maintain 75%+ attendance and track approval status on jnanabhumi.ap.gov.in using your Application ID or Aadhaar.",
+        "spokenText": "Step 4. Maintain at least 75 percent attendance and track your fee release on jnanabhumi dot ap dot gov dot in.",
+        "portalOrOffice": "jnanabhumi.ap.gov.in"
+      }
+    ],
+    "officialSources": [
+      { "name": "AP Jnanabhumi Official Portal", "url": "https://jnanabhumi.ap.gov.in" },
+      { "name": "Grama & Ward Sachivalayam Portal", "url": "https://gramawardsachivalayam.ap.gov.in" }
+    ],
+    "verificationNote": "Requires official verification: confirm current academic-year official scheme title, disbursement routing (college vs. mother account), and deadline on jnanabhumi.ap.gov.in.",
+    "requiresFurtherVerification": true,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ap-vasathi-deevena",
+    "name": "Andhra Pradesh Post-Matric Hostel & Maintenance Allowance — Vasathi Deevena (MTF via Jnanabhumi)",
+    "shortName": "AP Vasathi Deevena (MTF)",
+    "governmentAuthority": "Social Welfare & Allied Departments (Jnanabhumi), Government of Andhra Pradesh",
+    "category": "education",
+    "governmentLevel": "state",
+    "applicableStates": ["Andhra Pradesh"],
+    "targetBeneficiaries": "Eligible post-matric college students in Andhra Pradesh needing hostel and food maintenance assistance.",
+    "shortDescription": "Andhra Pradesh post-matric Maintenance & Hostel Fee (MTF) allowance supporting food and lodging expenses for low-income higher-education students via Jnanabhumi.",
+    "benefitsSummary": "Annual hostel and food maintenance allowance: ₹10,000 (ITI), ₹15,000 (Polytechnic), and ₹20,000 (Degree, Engineering, Medicine & PG) — confirm current-cycle release rules on jnanabhumi.ap.gov.in.",
+    "benefitAmountDetails": [
+      "ITI students: up to ₹10,000 per academic year.",
+      "Polytechnic students: up to ₹15,000 per academic year.",
+      "Degree, Engineering, Medicine, and PG students: up to ₹20,000 per academic year.",
+      "Processed alongside Post-Matric Scholarships on the AP Jnanabhumi portal (confirm active academic-year sanction norms on jnanabhumi.ap.gov.in)."
+    ],
+    "eligibilityRequirements": [
+      "Permanent resident of Andhra Pradesh pursuing recognized ITI, Polytechnic, Degree, or PG courses.",
+      "Annual family income under ₹2,50,000 with valid AP Rice Card / income certificate.",
+      "Minimum 75% attendance and compliance with AP Jnanabhumi family asset/tax exclusions."
+    ],
+    "exclusionCriteria": [
+      "Residents of states other than Andhra Pradesh.",
+      "Family annual income exceeding ₹2.5 lakh, income-tax payers, or government-employed parents."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Student & Mother Aadhaar Cards",
+        "simpleExplanation": "Used for Jnanabhumi biometric authentication and beneficiary linking.",
+        "whereToGet": "UIDAI / Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "income_certificate",
+        "name": "Income Certificate / AP Rice Card (≤ ₹2.5 Lakh)",
+        "simpleExplanation": "Confirms family income eligibility.",
+        "whereToGet": "Grama / Ward Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "educational_certificates",
+        "name": "College Bonafide / Hostel Certificate & Bank Passbook",
+        "simpleExplanation": "Verifies current post-matric enrollment and bank account details.",
+        "whereToGet": "College / Hostel Office & Bank",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Applied jointly through your college Principal / Scholarship Desk on the official Jnanabhumi portal (jnanabhumi.ap.gov.in) with Sachivalayam biometric verification.",
+    "officialWebsite": "https://jnanabhumi.ap.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Verify Eligibility on Jnanabhumi with Your College Office",
+        "instruction": "Check with your college scholarship desk that your Post-Matric Maintenance Allowance (MTF) application is linked with your Jnanabhumi profile.",
+        "spokenText": "Step 1. Confirm with your college scholarship desk that your maintenance and hostel allowance form is active on Jnanabhumi.",
+        "portalOrOffice": "College Scholarship Desk"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Keep Aadhaar, Income Certificate, and Bank Details Ready",
+        "instruction": "Ensure Aadhaar-bank seeding and AP Rice Card / income certificate (below ₹2.5 lakh) are verified.",
+        "spokenText": "Step 2. Keep your Aadhaar, income certificate under 2.5 lakh rupees, and Aadhaar-linked bank details ready.",
+        "portalOrOffice": "At home / Bank"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete Biometric e-KYC at College or Sachivalayam",
+        "instruction": "Complete student/guardian biometric authentication at your college or Grama/Ward Sachivalayam.",
+        "spokenText": "Step 3. Complete biometric e-K-Y-C at your college or local Sachivalayam.",
+        "portalOrOffice": "College / Grama or Ward Sachivalayam"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Maintain 75% Attendance and Track Release on Jnanabhumi",
+        "instruction": "Check verification and installment status on jnanabhumi.ap.gov.in.",
+        "spokenText": "Step 4. Maintain 75 percent attendance and track your payment status on jnanabhumi dot ap dot gov dot in.",
+        "portalOrOffice": "jnanabhumi.ap.gov.in"
+      }
+    ],
+    "officialSources": [
+      { "name": "AP Jnanabhumi Official Portal", "url": "https://jnanabhumi.ap.gov.in" },
+      { "name": "Grama & Ward Sachivalayam Portal", "url": "https://gramawardsachivalayam.ap.gov.in" }
+    ],
+    "verificationNote": "Requires official verification: confirm current academic-year MTF nomenclature, hostel verification norms, and release dates on jnanabhumi.ap.gov.in.",
+    "requiresFurtherVerification": true,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ap-thalliki-vandanam",
+    "name": "Thalliki Vandanam (Andhra Pradesh School Education Assistance)",
+    "shortName": "Thalliki Vandanam (AP)",
+    "governmentAuthority": "Department of School Education, Government of Andhra Pradesh",
+    "category": "education",
+    "governmentLevel": "state",
+    "applicableStates": ["Andhra Pradesh"],
+    "targetBeneficiaries": "Mothers or guardians of eligible students studying in Classes 1 to 12 (including Intermediate) in Andhra Pradesh.",
+    "shortDescription": "Active Andhra Pradesh school education financial assistance scheme (succeeding Jagananna Amma Vodi) supporting families of school-going children from Class 1 to Class 12.",
+    "benefitsSummary": "₹15,000 per year per eligible school student in Classes 1–12 (₹13,000 credited via DBT to the mother/guardian's account + ₹2,000 for school maintenance; verify latest GO on gsws-nbm.ap.gov.in).",
+    "benefitAmountDetails": [
+      "Annual financial assistance of ₹15,000 per eligible school-going child from Class 1 to Class 12 (including Intermediate).",
+      "₹13,000 credited directly to the mother or guardian's Aadhaar-linked bank account; ₹2,000 allocated toward school sanitation and maintenance.",
+      "Applicable to students in recognized government, aided, and private schools/junior colleges meeting attendance and household norms."
+    ],
+    "eligibilityRequirements": [
+      "Permanent resident of Andhra Pradesh with valid AP White Rice Card / eligible low-income household status.",
+      "Child enrolled in Class 1 to Class 12 (or Intermediate) in a recognized school/college in Andhra Pradesh.",
+      "Minimum required school attendance (typically 75% — verify active academic-year circular) and compliance with AP six-step household validation."
+    ],
+    "exclusionCriteria": [
+      "Residents outside Andhra Pradesh.",
+      "Families with regular government employees, income-tax payers, or exceeding AP six-step household asset limits."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Mother/Guardian & Student Aadhaar Cards",
+        "simpleExplanation": "Used for e-KYC and beneficiary mapping in school and Sachivalayam records.",
+        "whereToGet": "UIDAI / Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "Andhra Pradesh Rice Card",
+        "simpleExplanation": "Confirms household eligibility under state welfare records.",
+        "whereToGet": "Grama / Ward Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "bank_passbook",
+        "name": "Mother/Guardian Aadhaar-Seeded Bank Account",
+        "simpleExplanation": "Annual assistance is credited via DBT directly to the mother/guardian's bank account.",
+        "whereToGet": "Your Bank Branch",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Student data is verified through the school Child Info / UDISE database and Grama/Ward Sachivalayam; status tracked on gsws-nbm.ap.gov.in.",
+    "officialWebsite": "https://gsws-nbm.ap.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Confirm Child's Enrollment & Mother's Aadhaar Mapping at School",
+        "instruction": "Verify with your child's school headmaster that the student's Aadhaar, mother's Aadhaar, and UDISE/Child Info details are accurately entered.",
+        "spokenText": "Step 1. Confirm with your child's school that both student and mother Aadhaar details are correctly updated.",
+        "portalOrOffice": "Child's School / Junior College"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Verify Eligible Beneficiary List at Grama/Ward Sachivalayam",
+        "instruction": "Check the provisional eligible list published at your Grama/Ward Sachivalayam or on gsws-nbm.ap.gov.in and file any grievance if a detail is missing.",
+        "spokenText": "Step 2. Check the eligible list at your Grama or Ward Sachivalayam or on gsws-nbm dot ap dot gov dot in.",
+        "portalOrOffice": "Grama / Ward Sachivalayam / gsws-nbm.ap.gov.in"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Complete e-KYC & Confirm NPCI Bank Seeding",
+        "instruction": "Complete mother/guardian e-KYC at Sachivalayam and confirm NPCI Aadhaar seeding is active on the bank account.",
+        "spokenText": "Step 3. Complete e-K-Y-C at your Sachivalayam and check that NPCI Aadhaar bank seeding is active.",
+        "portalOrOffice": "Sachivalayam / Bank Branch"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Track Payment Release on GSWS Portal",
+        "instruction": "Track beneficiary and disbursement status online at gsws-nbm.ap.gov.in.",
+        "spokenText": "Step 4. Track your payment status on the official Andhra Pradesh beneficiary portal.",
+        "portalOrOffice": "gsws-nbm.ap.gov.in"
+      }
+    ],
+    "officialSources": [
+      { "name": "AP GSWS Beneficiary Management Portal", "url": "https://gsws-nbm.ap.gov.in" },
+      { "name": "Grama & Ward Sachivalayam Portal", "url": "https://gramawardsachivalayam.ap.gov.in" }
+    ],
+    "verificationNote": "Requires official verification for exact academic-year release dates, multi-child rules, and latest six-step eligibility thresholds at your Grama/Ward Sachivalayam or gsws-nbm.ap.gov.in.",
+    "requiresFurtherVerification": true,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ap-deepam-2",
+    "name": "Deepam 2.0 Free LPG Cylinder Scheme (Andhra Pradesh)",
+    "shortName": "Deepam 2.0 (AP)",
+    "governmentAuthority": "Department of Civil Supplies, Government of Andhra Pradesh",
+    "category": "livelihood",
+    "governmentLevel": "state",
+    "applicableStates": ["Andhra Pradesh"],
+    "targetBeneficiaries": "Women in Andhra Pradesh White Rice Card households with an active domestic LPG connection.",
+    "shortDescription": "Andhra Pradesh welfare scheme providing three free 14.2 kg domestic LPG cylinder refills every financial year via Direct Benefit Transfer subsidy.",
+    "benefitsSummary": "3 free 14.2 kg LPG cylinder refills per financial year (one per 4-month block: Apr–Jul, Aug–Nov, Dec–Mar), reimbursed directly to your Aadhaar-linked bank account.",
+    "benefitAmountDetails": [
+      "Three free domestic LPG cylinder refills per financial year — one cylinder in each four-month block (April–July, August–November, December–March).",
+      "Beneficiary books and pays for the cylinder refill at delivery; the state government refunds the refill subsidy directly via DBT.",
+      "Unused cylinder quota in a four-month block does not carry forward to the next block."
+    ],
+    "eligibilityRequirements": [
+      "Permanent female resident of Andhra Pradesh aged 18 years or above.",
+      "Household holds a valid Andhra Pradesh White Rice Card (BPL Ration Card).",
+      "Active domestic LPG connection registered in the woman's name with completed LPG e-KYC and Aadhaar-seeded bank account."
+    ],
+    "exclusionCriteria": [
+      "Households outside Andhra Pradesh or without a valid AP White Rice Card.",
+      "Households whose LPG connection is not registered in a woman's name or whose LPG e-KYC is incomplete."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Woman Beneficiary's Aadhaar Card",
+        "simpleExplanation": "Required for LPG e-KYC and DBT bank account verification.",
+        "whereToGet": "UIDAI / Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "ration_card",
+        "name": "Andhra Pradesh White Rice Card",
+        "simpleExplanation": "Used to verify household eligibility and track Deepam 2.0 status.",
+        "whereToGet": "Grama / Ward Sachivalayam",
+        "mandatory": true
+      },
+      {
+        "id": "lpg_passbook",
+        "name": "Domestic LPG Consumer Passbook & Aadhaar-Linked Bank Account",
+        "simpleExplanation": "Confirms active gas connection in the woman's name and DBT refund routing.",
+        "whereToGet": "Your LPG Gas Agency & Bank Branch",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Ensure LPG e-KYC is completed at your gas agency (Indane, HP Gas, Bharatgas), book your cylinder normally, and check Deepam 2.0 status on gsws-nbm.ap.gov.in using your Rice Card.",
+    "officialWebsite": "https://gsws-nbm.ap.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Complete LPG e-KYC and Verify Connection Is in a Woman's Name",
+        "instruction": "Confirm your active LPG connection is in a woman family member's name and complete biometric/Aadhaar e-KYC at your gas agency.",
+        "spokenText": "Step 1. Ensure your domestic gas connection is in a woman's name and complete LPG e-K-Y-C at your gas agency.",
+        "portalOrOffice": "Local LPG Gas Distributor"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Check Deepam 2.0 Eligibility with Your AP Rice Card",
+        "instruction": "Visit gsws-nbm.ap.gov.in (or your Grama/Ward Sachivalayam) and check Deepam 2.0 Status using your White Rice Card number.",
+        "spokenText": "Step 2. Check your Deepam 2.0 eligibility on gsws-nbm dot ap dot gov dot in using your Rice Card number.",
+        "portalOrOffice": "gsws-nbm.ap.gov.in / Sachivalayam"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Book One Cylinder Refill Within Each 4-Month Block",
+        "instruction": "Book your LPG refill once during April–July, August–November, and December–March through your regular gas booking number.",
+        "spokenText": "Step 3. Book one gas refill in each four-month period through your regular gas booking number.",
+        "portalOrOffice": "Indane / HP Gas / Bharatgas Booking"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Receive DBT Subsidy Refund in Your Bank Account",
+        "instruction": "After delivery, the state government credits the refill subsidy directly to your Aadhaar-seeded bank account. Report issues via AP helpline 1967.",
+        "spokenText": "Step 4. After cylinder delivery, the refund credits to your bank account. Call helpline 1967 for support.",
+        "portalOrOffice": "Direct Bank Transfer / Helpline 1967"
+      }
+    ],
+    "officialSources": [
+      { "name": "AP GSWS Beneficiary Management Portal", "url": "https://gsws-nbm.ap.gov.in" },
+      { "name": "AP Civil Supplies Department", "url": "https://civilsupplies.ap.gov.in" }
+    ],
+    "verificationNote": "Verify active four-month block booking dates and subsidy credit status on gsws-nbm.ap.gov.in or toll-free AP Civil Supplies helpline 1967.",
+    "requiresFurtherVerification": false,
+    "lastVerifiedDate": "2026-11-28"
+  },
+  {
+    "id": "ap-talli-bidda-express",
+    "name": "Talli Bidda Express & Maternal Care Support (Andhra Pradesh)",
+    "shortName": "Talli Bidda Express (AP)",
+    "governmentAuthority": "Department of Health, Medical & Family Welfare, Government of Andhra Pradesh",
+    "category": "healthcare",
+    "governmentLevel": "state",
+    "applicableStates": ["Andhra Pradesh"],
+    "targetBeneficiaries": "Pregnant women and new mothers delivering at government hospitals in Andhra Pradesh.",
+    "shortDescription": "Andhra Pradesh public maternal health transport service providing safe, free drop-home ambulance transport for new mothers and newborns discharged from government hospitals.",
+    "benefitsSummary": "Free, safe door-to-door drop-home transport from government hospitals after institutional delivery, alongside access to free government antenatal and newborn care (verify current baby kit availability at local PHC / 104).",
+    "benefitAmountDetails": [
+      "Free safe transport (Talli Bidda Express) from government maternity hospitals / PHCs / CHCs directly to the mother's residence upon discharge.",
+      "Complements central PMMVY and Janani Suraksha Yojana (JSY) institutional delivery support.",
+      "Note: Verify availability of additional state newborn care kits / Dr. NTR Baby Kit distribution in your district via local PHC or AP health helpline 104."
+    ],
+    "eligibilityRequirements": [
+      "Pregnant woman / new mother residing in Andhra Pradesh.",
+      "Institutional delivery conducted at an Andhra Pradesh Government Hospital, Area Hospital, CHC, or PHC."
+    ],
+    "exclusionCriteria": [
+      "Deliveries outside Andhra Pradesh or at non-participating private hospitals (for Talli Bidda Express drop-home service)."
+    ],
+    "requiredDocuments": [
+      {
+        "id": "aadhaar",
+        "name": "Mother's Aadhaar Card",
+        "simpleExplanation": "Used for hospital maternity registration and discharge record.",
+        "whereToGet": "UIDAI / Aadhaar Seva Kendra",
+        "mandatory": true
+      },
+      {
+        "id": "mcp_card",
+        "name": "Mother & Child Protection (MCP) Card & Discharge Summary",
+        "simpleExplanation": "Confirms institutional delivery at the government health facility.",
+        "whereToGet": "Government Hospital / PHC / Anganwadi Centre",
+        "mandatory": true
+      }
+    ],
+    "applicationMethod": "Arranged directly at the government hospital maternity ward / discharge desk or by calling Andhra Pradesh maternal health helpline 104 / 102.",
+    "officialWebsite": "https://hmfw.ap.gov.in",
+    "applicationWorkflow": [
+      {
+        "stepNumber": 1,
+        "title": "Register Pregnancy at Your Local PHC or Anganwadi",
+        "instruction": "Register your pregnancy early at your village ANM, Anganwadi Centre, or Primary Health Centre and keep your MCP card updated.",
+        "spokenText": "Step 1. Register your pregnancy at your village Anganwadi or Primary Health Centre.",
+        "portalOrOffice": "PHC / Anganwadi Centre"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Request Talli Bidda Express at Hospital Discharge Desk",
+        "instruction": "After delivery at a government hospital, inform the maternity ward nurse or discharge counter to book free Talli Bidda Express transport home.",
+        "spokenText": "Step 2. After delivery at the government hospital, ask the maternity ward desk to book free Talli Bidda Express transport.",
+        "portalOrOffice": "Government Hospital Maternity Ward"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Confirm Follow-Up Immunization & Helpline Support",
+        "instruction": "Keep your discharge summary and MCP card for newborn immunization and call AP health helpline 104 for any maternal care guidance.",
+        "spokenText": "Step 3. Keep your discharge summary and call helpline 104 for any maternal or newborn health guidance.",
+        "portalOrOffice": "AP Health Helpline 104 / hmfw.ap.gov.in"
+      }
+    ],
+    "officialSources": [
+      { "name": "AP Health, Medical & Family Welfare Department", "url": "https://hmfw.ap.gov.in" }
+    ],
+    "verificationNote": "Requires official verification: confirm active Talli Bidda Express dispatch and newborn baby kit availability in your district via your local PHC or AP health helpline 104.",
+    "requiresFurtherVerification": true,
+    "lastVerifiedDate": "2026-11-28"
+  }
+]
